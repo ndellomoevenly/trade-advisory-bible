@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Global Trade Advisory Bible</title>
+<style>
+:root{color-scheme:light;
+--ink:#1a2230;--muted:#5c6a7e;--line:#e2e7ef;--bg:#f6f8fb;--card:#ffffff;
+--accent:#1f4e79;--accent2:#2e7d5b;--warn:#8a5a00;--warnbg:#fff6e6;--chip:#eef2f8;
+--radius:12px;--sh:0 1px 3px rgba(20,40,80,.06),0 6px 24px rgba(20,40,80,.05);}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.layout{display:flex;min-height:100vh}
+/* sidebar */
+.side{width:290px;flex:0 0 290px;background:#0f2438;color:#dfe8f2;position:sticky;top:0;height:100vh;overflow-y:auto;padding:0}
+.brand{padding:20px 20px 14px;border-bottom:1px solid rgba(255,255,255,.08)}
+.brand h1{font-size:16px;margin:0 0 3px;letter-spacing:.2px;color:#fff}
+.brand .sub{font-size:11.5px;color:#8fa6bd;line-height:1.4}
+.search{padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.08)}
+.search input{width:100%;padding:9px 11px;border-radius:8px;border:1px solid rgba(255,255,255,.14);background:#0b1c2d;color:#eaf1f8;font-size:13px}
+.search input::placeholder{color:#7d93a9}
+.nav{padding:8px 8px 40px}
+.nav button{display:block;width:100%;text-align:left;background:none;border:none;color:#cdd9e6;font:13px/1.4 inherit;padding:9px 12px;border-radius:8px;cursor:pointer;margin:1px 0}
+.nav button:hover{background:rgba(255,255,255,.06);color:#fff}
+.nav button.active{background:var(--accent);color:#fff;font-weight:600}
+.nav button .vn{display:inline-block;min-width:34px;color:#6f8aa5;font-variant-numeric:tabular-nums;font-size:11px}
+.nav button.active .vn{color:#bcd4ec}
+.nav .grp{font-size:10.5px;text-transform:uppercase;letter-spacing:1px;color:#5f7791;padding:14px 12px 4px}
+/* main */
+.main{flex:1;min-width:0;padding:0}
+.wrap{max-width:900px;margin:0 auto;padding:34px 40px 90px}
+.topbar{position:sticky;top:0;z-index:5;background:rgba(246,248,251,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:10px 40px;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+.topbar .crumb b{color:var(--ink)}
+.vhead{border-bottom:2px solid var(--accent);padding-bottom:14px;margin-bottom:8px}
+.vhead .kick{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);font-weight:700}
+.vhead h2{font-size:27px;margin:6px 0 4px;line-height:1.2}
+.vhead p{margin:0;color:var(--muted);font-size:15px}
+.sec{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--sh);padding:22px 24px;margin:16px 0}
+.sec > h3{margin:0 0 12px;font-size:14px;letter-spacing:.4px;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:8px}
+.sec > h3 .ic{font-size:15px}
+.sec h4{font-size:15px;margin:16px 0 6px;color:var(--ink)}
+.sec p{margin:9px 0}
+.sec ul,.sec ol{margin:8px 0;padding-left:22px}
+.sec li{margin:5px 0}
+.term{border-left:3px solid var(--chip);padding:2px 0 2px 12px;margin:8px 0}
+.term b{color:var(--accent)}
+table.def{width:100%;border-collapse:collapse;margin:10px 0;font-size:13.5px}
+table.def td{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+table.def td:first-child{width:32%;font-weight:600;background:#f9fbfd;color:var(--accent)}
+.flow{counter-reset:step;margin:12px 0;padding:0;list-style:none}
+.flow li{position:relative;padding:8px 0 8px 40px;border-left:2px solid var(--line);margin-left:12px}
+.flow li:before{counter-increment:step;content:counter(step);position:absolute;left:-15px;top:6px;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.case{background:#f4f8f5;border:1px solid #d6e7dc;border-left:4px solid var(--accent2);border-radius:8px;padding:14px 16px;margin:10px 0}
+.case .lbl{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--accent2);font-weight:700}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:720px){.grid2{grid-template-columns:1fr}}
+.miss h4,.best h4{margin-top:0}
+.miss{background:#fdf3f3;border:1px solid #f0d6d6;border-radius:8px;padding:12px 14px}
+.miss h4{color:#a13b3b}
+.best{background:#f1f7f3;border:1px solid #d3e6da;border-radius:8px;padding:12px 14px}
+.best h4{color:var(--accent2)}
+.check li{list-style:none;position:relative;padding-left:26px;margin:6px 0}
+.check{padding-left:0}
+.check li:before{content:"☐";position:absolute;left:0;top:-1px;color:var(--accent);font-size:16px}
+.ai{background:#f3f5fc;border:1px solid #dde3f4;border-radius:8px;padding:12px 16px}
+.ai h4{color:#3a4db0;margin-top:0}
+.q{background:#fbfbfd;border:1px dashed var(--line);border-radius:8px;padding:12px 16px}
+.q ol{margin:4px 0}
+.src{font-size:13px;color:var(--muted)}
+.src li{margin:4px 0}
+.chip{display:inline-block;background:var(--chip);color:var(--accent);border-radius:20px;padding:3px 11px;font-size:11.5px;font-weight:600;margin:3px 4px 3px 0}
+.banner{background:var(--warnbg);border:1px solid #f0dcae;border-radius:10px;padding:12px 16px;font-size:13px;color:var(--warn);margin:14px 0}
+.banner b{color:#6f4700}
+.kpi{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0}
+.kpi div{flex:1;min-width:130px;background:#f9fbfd;border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.kpi div b{display:block;font-size:20px;color:var(--accent)}
+.kpi div span{font-size:11.5px;color:var(--muted)}
+.hero{background:linear-gradient(135deg,#0f2438,#1f4e79);color:#fff;border-radius:16px;padding:30px 32px;margin-bottom:18px}
+.hero h2{margin:0 0 8px;font-size:24px}
+.hero p{margin:6px 0;color:#d3e2f1;font-size:14.5px}
+.tocgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+@media(max-width:720px){.tocgrid{grid-template-columns:1fr}}
+.tocgrid button{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;cursor:pointer;font:inherit;box-shadow:var(--sh)}
+.tocgrid button:hover{border-color:var(--accent)}
+.tocgrid button b{color:var(--accent);display:block;font-size:13.5px}
+.tocgrid button span{font-size:12px;color:var(--muted)}
+.nohit{display:none;padding:8px 12px;color:#7d93a9;font-size:12px}
+.footy{color:var(--muted);font-size:12px;margin-top:26px;border-top:1px solid var(--line);padding-top:14px}
+.pill{font-size:11px;background:var(--accent2);color:#fff;padding:2px 8px;border-radius:12px;vertical-align:middle}
+</style>
+</head>
+<body>
+<div class="layout">
+  <aside class="side">
+    <div class="brand">
+      <h1>The Global Trade Advisory Bible</h1>
+      <div class="sub">Internal knowledge base · training curriculum · consulting methodology · IP repository</div>
+    </div>
+    <div class="search"><input id="q" type="search" placeholder="Filter volumes…" autocomplete="off"></div>
+    <nav class="nav" id="nav"></nav>
+  </aside>
+  <main class="main">
+    <div class="topbar">
+      <div class="crumb" id="crumb"><b>Home</b></div>
+      <div>Reference edition · current as of July 2026</div>
+    </div>
+    <div class="wrap" id="content"></div>
+  </main>
+</div>
+<script>
+/* ---------- rendering helpers ---------- */
+const el = (h)=>{const d=document.createElement('div');d.innerHTML=h;return d.firstElementChild;};
+function ul(items,cls=''){return '<ul'+(cls?' class="'+cls+'"':'')+'>'+items.map(i=>'<li>'+i+'</li>').join('')+'</ul>';}
+function terms(rows){return '<table class="def">'+rows.map(r=>'<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>').join('')+'</table>';}
+function flow(steps){return '<ol class="flow">'+steps.map(s=>'<li>'+s+'</li>').join('')+'</ol>';}
+function sources(rows){return '<ul class="src">'+rows.map(r=>'<li><a href="'+r[1]+'" target="_blank" rel="noopener">'+r[0]+'</a></li>').join('')+'</ul>';}
+
+function section(title,icon,body){return '<div class="sec"><h3><span class="ic">'+icon+'</span>'+title+'</h3>'+body+'</div>';}
+
+function renderVolume(v){
+  let h = '<div class="vhead"><div class="kick">Volume '+v.roman+'</div><h2>'+v.title+'</h2><p>'+v.subtitle+'</p></div>';
+  if(v.banner) h += '<div class="banner">'+v.banner+'</div>';
+  const c = v.c;
+  if(c.objectives) h += section('Learning Objectives','🎯','<p>After working through this volume you will be able to:</p>'+ul(c.objectives));
+  if(c.context)    h += section('Business Context','🧭',c.context);
+  if(c.terms)      h += section('Key Terminology','📘',terms(c.terms));
+  if(c.legal)      h += section('Legal &amp; Regulatory Framework','⚖️',c.legal);
+  if(c.explain)    h += section('Detailed Explanation (Plain English)','💡',c.explain);
+  if(c.workflow)   h += section('Process Map &amp; Workflow','🔀',(c.workflowIntro||'')+flow(c.workflow));
+  if(c.examples)   h += section('Examples &amp; Case Studies','📎',c.examples);
+  if(c.mistakes||c.best) h += section('Common Mistakes &amp; Best Practices','✅','<div class="grid2"><div class="miss"><h4>Common mistakes</h4>'+ul(c.mistakes||[])+'</div><div class="best"><h4>Best practices</h4>'+ul(c.best||[])+'</div></div>');
+  if(c.checklist)  h += section('Checklist / SOP','📋','<div class="check">'+ul(c.checklist,'check')+'</div>');
+  if(c.ai)         h += section('Technology &amp; AI Opportunities','🤖','<div class="ai"><h4>Where software and AI create leverage</h4>'+ul(c.ai)+'</div>');
+  if(c.review)     h += section('Review Questions','❓','<div class="q"><ol>'+c.review.map(q=>'<li>'+q+'</li>').join('')+'</ol></div>');
+  if(c.sources)    h += section('Primary Source References','🔗',sources(c.sources));
+  h += '<div class="footy">Volume '+v.roman+' · '+v.title+' · The Global Trade Advisory Bible. This reference is an educational knowledge base, not legal advice. Tariff and enforcement posture is volatile; validate rates and rulings against primary sources before acting.</div>';
+  return h;
+}
+</script>
+<script id="data">
+/* ================= CONTENT ================= */
+const HOME = {home:true};
+const V = [
+{roman:'I',short:'Business Strategy & Industry',title:'Business Strategy & Industry',
+ subtitle:'The customs brokerage and trade advisory market, business models, economics, and how to build a defensible firm.',
+ c:{
+ objectives:['Describe the structure of the U.S. customs brokerage and trade advisory industry and where money is made',
+ 'Distinguish a transactional brokerage from a high-margin advisory practice and choose a wedge',
+ 'Model the unit economics of entries, advisory retainers, and technology revenue',
+ 'Identify the regulatory and structural moats that protect an incumbent broker',
+ 'Articulate a go-to-market motion for winning mid-market importers'],
+ context:'<p>Customs brokerage is a licensed, regulated intermediary business: importers legally may file their own entries, but almost none do, so brokers file the overwhelming majority of the ~35 million+ formal entries processed each year. The industry is barbelled. At one end sit the global forwarders and integrators (Kuehne+Nagel, DHL, DSV, Expeditors, C.H. Robinson, FedEx/UPS brokerage) who treat brokerage as an attach-on to freight. At the other sit thousands of small, often single-license shops competing on price per entry. The white space is <b>advisory</b>: classification, valuation, origin, duty optimization, and compliance program design, which is sold on expertise and priced on value rather than on transaction volume.</p><p>The strategic thesis for a new firm: brokerage is the wedge that generates data and trust; advisory and technology are where margin and defensibility live. A firm that only files entries competes on cents per transaction. A firm that reduces a client’s duty bill, keeps them out of penalties, and instruments their trade data commands retainers and success fees.</p>',
+ terms:[['Customs broker','A private individual, partnership, association, or corporation licensed by CBP to transact customs business on behalf of importers.'],
+ ['Customs business','Activities involving transactions with CBP concerning entry, classification, valuation, payment of duties, drawback, and refunds — the licensed monopoly.'],
+ ['Forwarder / NVOCC','Arranges international freight; often bundles brokerage but is a distinct regulated role (FMC-regulated for ocean).'],
+ ['Trade advisory','Non-transactional consulting: classification opinions, valuation studies, origin engineering, FTA qualification, program audits, prior disclosures.'],
+ ['Landed cost','Total cost of an imported good: product + freight + insurance + duties + fees + brokerage. The number importers actually care about.'],
+ ['Book of business','Portfolio of importer clients and recurring entry volume — the core asset value of a brokerage.']],
+ legal:'<p>Entry into the industry is gated by federal licensure (19 U.S.C. § 1641; 19 C.F.R. Part 111). A firm must employ at least one individually licensed broker and hold a district or national permit. This licensing barrier is itself the primary structural moat: you cannot simply spin up a brokerage the way you can a marketing agency. The CBP broker exam has historically had pass rates in the low-to-mid teens to ~30% depending on the sitting, which constrains labor supply and keeps licensed talent scarce and valuable.</p>',
+ explain:'<p><b>How the money works.</b> Transactional brokerage revenue is entry fees (often $30–$125 per entry), plus per-line and disbursement/ancillary fees (ISF filing, PGA line fees, single-entry bonds, duty advancement). Gross margins are thin and volume-driven; the model rewards automation and scale. Advisory revenue is project fees and retainers ($10k–$250k+ engagements for classification databases, valuation studies, FTA programs, audit defense) at 50–80% gross margin. Technology revenue (SaaS classification, landed-cost tools, compliance dashboards) is the third leg and the one that can eventually be worth more than the services.</p><p><b>The defensible firm</b> stacks all three: brokerage generates the transaction data and daily client contact; advisory monetizes expertise and creates switching costs; software productizes the methodology so it scales beyond the founder’s hours. The strategic risk is commoditization — brokerage-only firms are being squeezed by automation and by forwarders giving brokerage away to win freight.</p>',
+ workflowIntro:'<p>A pragmatic build sequence for a new advisory-led brokerage:</p>',
+ workflow:['Secure the license and permit; recruit or become the qualifying licensed broker.',
+ 'Pick a wedge — an industry vertical (e.g., medical devices, apparel, industrial machinery) or a pain (post-2025 tariff exposure) where advisory demand is acute.',
+ 'Land 5–10 anchor importers on brokerage to generate recurring data and trust.',
+ 'Layer advisory: run a duty-savings or classification-accuracy assessment on each anchor to prove ROI and expand the relationship.',
+ 'Instrument everything: capture classification, valuation, and origin decisions as structured data.',
+ 'Productize the recurring methodology into internal tooling, then into client-facing software.',
+ 'Expand by vertical and by referral; use documented savings as the case-study engine.'],
+ examples:'<div class="case"><span class="lbl">Case study — the tariff shock wedge</span><p>The 2025–26 tariff upheaval (Section 232 expansions, new Section 301 investigations, the collapse of the IEEPA tariffs, de minimis suspension) created acute, board-level demand for landed-cost certainty. A firm that positions as “we quantify your tariff exposure and legally reduce it” can win mid-market importers who never previously bought advisory. The engagement pattern: exposure assessment (fixed fee) → mitigation roadmap (FTZ, origin, valuation, tariff engineering) → implementation + ongoing monitoring retainer.</p></div>',
+ mistakes:['Competing purely on entry price against forwarders who treat brokerage as a loss leader.',
+ 'Selling hours instead of outcomes; leaving duty-savings value on the table.',
+ 'Founder-dependence: all expertise in one licensed broker’s head, nothing productized.',
+ 'Under-pricing advisory because it feels like “just answering questions.”'],
+ best:['Anchor pricing to quantified landed-cost or penalty-avoidance value.',
+ 'Use brokerage as a data flywheel, not just a fee line.',
+ 'Build a repeatable assessment product that converts brokerage clients into advisory clients.',
+ 'Track and publish (anonymized) savings as your primary sales asset.'],
+ checklist:['Confirm the license/permit strategy and qualifying broker before signing clients',
+ 'Define the target vertical and ideal-customer profile in one sentence',
+ 'Build a standard “assessment” offer with fixed scope and price',
+ 'Set a three-legged revenue model target (brokerage / advisory / software)',
+ 'Create an anonymized savings case-study template',
+ 'Establish referral and partner (freight, legal, accounting) channels'],
+ ai:['LLM-assisted classification and landed-cost quoting to compress the cost of transactional work toward zero',
+ 'Automated tariff-exposure monitoring that alerts clients when new actions hit their HTS codes',
+ 'A productized “duty savings assessment” that ingests entry history and surfaces opportunities',
+ 'CRM + entry-data enrichment to spot upsell moments (rising duty spend, new origins, PGA flags)'],
+ review:['Where does margin actually come from in a modern brokerage, and why is entry-only a losing position?',
+ 'What is the licensing moat and how does it shape labor supply?',
+ 'Describe the three-legged revenue model and how brokerage feeds the other two legs.',
+ 'Why did 2025–26 create unusual advisory demand, and how would you package an offer around it?'],
+ sources:[['19 U.S.C. § 1641 — Customs brokers','https://uscode.house.gov/'],
+ ['19 C.F.R. Part 111 — Customs Brokers','https://www.ecfr.gov/current/title-19/chapter-I/part-111'],
+ ['CBP — Customs Broker program','https://www.cbp.gov/trade/programs-administration/customs-brokers'],
+ ['NCBFAA — industry association','https://www.ncbfaa.org/']]
+}},
+
+{roman:'II',short:'Global Trade Fundamentals',title:'Global Trade Fundamentals',
+ subtitle:'How goods, documents, money, and legal responsibility move across borders — the shared vocabulary for everything that follows.',
+ c:{
+ objectives:['Trace the end-to-end flow of an international shipment and the parties involved',
+ 'Read the core trade documents and know what each one controls',
+ 'Apply Incoterms 2020 to allocate cost, risk, and customs responsibility',
+ 'Explain the WTO/WCO architecture that underpins national customs law',
+ 'Connect the physical, documentary, and financial supply chains'],
+ context:'<p>Every downstream discipline — classification, valuation, origin, duty planning — sits on top of a transaction between a seller and a buyer in different countries. Advisors who do not understand the underlying commercial deal (who owns the goods when, who pays freight, how payment is secured) give brittle advice. Fundamentals are the connective tissue: they explain why the entered value is what it is, why the origin is what it is, and who bears the duty.</p>',
+ terms:[['Exporter / Shipper','Party sending goods out of the origin country.'],
+ ['Importer of Record (IOR)','Party legally responsible to CBP for the entry, duties, and compliance. The advisory relationship centers here.'],
+ ['Consignee','Party to whom goods are shipped/delivered; may or may not be the IOR.'],
+ ['Commercial invoice','The seller’s bill; primary evidence of transaction value, parties, terms, and goods description.'],
+ ['Bill of lading (B/L) / Air waybill','Contract of carriage and, for ocean B/Ls, a document of title.'],
+ ['Packing list','Itemizes contents, weights, and dimensions; used for exam and reconciliation.'],
+ ['Incoterms 2020','ICC standard trade terms (EXW, FOB, CIF, DDP, etc.) allocating cost, risk, and obligations between buyer and seller.'],
+ ['HS / Harmonized System','WCO 6-digit global product nomenclature; the root of every national tariff schedule.'],
+ ['Letter of credit','Bank instrument securing payment against presentation of conforming documents.']],
+ legal:'<p>The global framework has two pillars. The <b>WTO</b> sets the rules-based trading system: most-favored-nation (MFN) treatment, national treatment, the Customs Valuation Agreement, and the Agreement on Rules of Origin. The <b>WCO</b> administers the Harmonized System (revised roughly every five years) and the Revised Kyoto Convention on customs procedure harmonization. National law — in the U.S., the Tariff Act of 1930 as amended, Title 19 U.S.C., and 19 C.F.R. — implements these commitments. This layering is why a Colombian coffee exporter, a German machine tool maker, and a Vietnamese apparel factory all classify under a schedule with the same first six digits.</p>',
+ explain:'<p><b>Three parallel supply chains move on every transaction.</b> The <i>physical</i> chain (factory → export haulage → port → vessel/aircraft → import port → clearance → delivery). The <i>documentary</i> chain (PO → commercial invoice + packing list → B/L/AWB → certificates → customs entry). The <i>financial</i> chain (payment terms, L/Cs, insurance, duty payment). Customs sits at the intersection: it reads the documentary chain to assess the physical goods and collect on the financial one.</p><p><b>Incoterms are decisive for customs.</b> Under EXW the buyer handles export and import formalities; under DDP the seller clears import and pays duty (and may need an IOR presence). The chosen Incoterm changes who the IOR is, what costs are dutiable, and where risk transfers — so it must be read before any valuation or entry work.</p>',
+ workflowIntro:'<p>Lifecycle of a typical import transaction:</p>',
+ workflow:['Buyer issues purchase order; parties agree price, terms, and Incoterm.',
+ 'Seller manufactures and prepares goods; issues commercial invoice and packing list.',
+ 'Freight booked; carrier issues B/L or air waybill; cargo insured.',
+ 'Advance data filed (e.g., ISF for ocean) before lading.',
+ 'Goods depart origin; documents flow to the importer/broker.',
+ 'Broker classifies, values, and files entry with CBP via ACE; PGA data transmitted as needed.',
+ 'Duties/fees estimated and paid; CBP releases cargo.',
+ 'Goods delivered; entry summary finalized; post-entry corrections/reconciliation as needed.'],
+ examples:'<div class="case"><span class="lbl">Case study — Incoterm changes the duty bill</span><p>A U.S. importer buys machinery CIF Los Angeles for $500,000. Because CIF includes international freight and insurance to the U.S. port, the invoice price bundles costs that may or may not be dutiable depending on how value is built (see Volume VI). Switching to FOB origin (freight billed separately) changes the invoice figure and forces a deliberate, documented valuation build-up rather than accepting a bundled number — often the first place an advisor finds either exposure or savings.</p></div>',
+ mistakes:['Treating the commercial invoice as gospel without checking Incoterm and payment terms.',
+ 'Ignoring who is truly the IOR (common in DDP and drop-ship models).',
+ 'Confusing the consignee with the importer of record.',
+ 'Overlooking that freight/insurance treatment flows from the Incoterm.'],
+ best:['Read the Incoterm first; it frames valuation, IOR, and cost allocation.',
+ 'Reconcile invoice, packing list, and B/L before filing — mismatches are exam and penalty triggers.',
+ 'Map the physical, documentary, and financial chains for every new client program.',
+ 'Confirm HS-to-national schedule linkage early to avoid rework.'],
+ checklist:['Identify IOR, consignee, seller, and buyer explicitly',
+ 'Record the Incoterm and what it includes/excludes',
+ 'Verify invoice ↔ packing list ↔ B/L consistency',
+ 'Confirm advance filings (ISF) obligations and deadlines',
+ 'Capture payment terms and any related-party indicators'],
+ ai:['Document-extraction models that parse invoices, packing lists, and B/Ls into structured entry data',
+ 'Automated three-way reconciliation (PO ↔ invoice ↔ B/L) with exception flagging',
+ 'Incoterm-aware landed-cost calculators',
+ 'Anomaly detection on document sets to pre-empt CBP exams'],
+ review:['Name the three parallel supply chains and where customs intersects them.',
+ 'How does the choice of Incoterm affect who the importer of record is?',
+ 'What is the relationship between the HS and a national tariff schedule?',
+ 'Which documents control carriage, payment, and dutiable value respectively?'],
+ sources:[['WTO — Customs Valuation Agreement','https://www.wto.org/english/tratop_e/cusval_e/cusval_e.htm'],
+ ['WCO — Harmonized System','https://www.wcoomd.org/en/topics/nomenclature/overview.aspx'],
+ ['ICC — Incoterms 2020','https://iccwbo.org/business-solutions/incoterms-rules/'],
+ ['CBP — Importer Security Filing (ISF)','https://www.cbp.gov/border-security/ports-entry/cargo-security/importer-security-filing-102']]
+}},
+
+{roman:'III',short:'U.S. Customs Law & Compliance',title:'U.S. Customs Law & Compliance',
+ subtitle:'The statutory and regulatory backbone: reasonable care, recordkeeping, penalties, prior disclosure, and CBP’s enforcement machinery.',
+ c:{
+ objectives:['Locate the primary sources of U.S. customs law and how they fit together',
+ 'Explain the importer’s duty of reasonable care and how CBP assesses it',
+ 'Distinguish § 592 fraud/gross-negligence/negligence penalties and their consequences',
+ 'Use prior disclosure and protests strategically',
+ 'Design a compliance program that survives a Focused Assessment'],
+ context:'<p>Customs compliance is where advisory earns its keep, because the downside is asymmetric: a misclassification that saves pennies per unit can compound into seven-figure liability across years of entries plus penalties. The importer — not the broker — bears ultimate legal responsibility, but brokers and advisors carry their own liability and, more importantly, are hired to keep clients out of trouble. Understanding the enforcement architecture lets an advisor price risk and defend it.</p>',
+ terms:[['Reasonable care','The importer’s affirmative legal duty (19 U.S.C. § 1484) to use care in classification, valuation, and entry — the standard CBP measures compliance against.'],
+ ['Entry / Entry summary','The act and the CBP Form 7501 declaration of goods, value, classification, and duties.'],
+ ['§ 1592 penalties','Civil penalties for material false statements/omissions, tiered by culpability: negligence, gross negligence, fraud.'],
+ ['Prior disclosure','Voluntary self-report of a violation before/without knowledge of a CBP investigation; sharply limits penalties.'],
+ ['Protest (§ 1514)','Formal challenge to a CBP decision (classification, value, liquidation) within 180 days of liquidation.'],
+ ['Liquidation','CBP’s final computation of duties on an entry; starts the protest clock.'],
+ ['Focused Assessment','CBP’s risk-based audit of an importer’s internal controls and compliance.'],
+ ['CF-28 / CF-29','Request for Information / Notice of Action — CBP’s inquiry and adjustment notices.']],
+ legal:'<p>The hierarchy: the <b>Tariff Act of 1930</b> (as amended, especially by the Customs Modernization Act of 1993) is codified in <b>Title 19 U.S.C.</b>; CBP’s implementing rules live in <b>19 C.F.R.</b> The Mod Act created the modern bargain: CBP shares responsibility (“informed compliance”) and the importer exercises “reasonable care.” Key statutes: § 1484 (entry/reasonable care), § 1485 (declaration), § 1509 (recordkeeping/exams), § 1592 (penalties), § 1514–1515 (protests), § 1592(c)(4) (prior disclosure). Records must be kept for <b>five years</b> from date of entry (the “(a)(1)(A) list”). Enforcement runs through CBP with referrals to ICE/HSI and DOJ for the serious cases.</p>',
+ explain:'<p><b>Reasonable care is the whole game.</b> CBP does not expect perfection; it expects a documented, defensible process: using qualified people, seeking binding rulings when unsure, keeping records, and correcting errors. An importer who classified carefully, sought a ruling, and kept records is in a fundamentally different penalty posture than one who guessed.</p><p><b>§ 1592 culpability tiers drive exposure.</b> Negligence caps at the lesser of the domestic value or 2× the lost duties (or 20% of value on non-revenue violations); gross negligence at 4× lost duties; fraud at the domestic value of the merchandise. <b>Prior disclosure</b> collapses these: a valid disclosure generally limits liability to the actual lost duties plus interest (and a small penalty capped at the interest for revenue-loss cases). This is why the reflex on discovering an error is: quantify, then evaluate prior disclosure before CBP finds it.</p><p><b>Protests</b> are the corrective lever going forward: file within 180 days of liquidation to challenge classification/value, and use § 1520(c)/reconciliation and Post Summary Corrections to fix errors pre-liquidation.</p>',
+ workflowIntro:'<p>Responding to a compliance event (e.g., discovering a misclassification):</p>',
+ workflow:['Contain: stop the erroneous practice going forward immediately.',
+ 'Quantify: calculate the loss of duties across all open/affected entries and years.',
+ 'Assess culpability and materiality; determine if it is revenue or non-revenue.',
+ 'Evaluate prior disclosure vs. wait-and-see, factoring investigation risk.',
+ 'If disclosing, perfect the disclosure (written, specific, with tender of duties) before CBP contact.',
+ 'Remediate: fix the root cause in the compliance program and document it.',
+ 'Monitor for CF-28/CF-29 and preserve all records.'],
+ examples:'<div class="case"><span class="lbl">Case study — prior disclosure math</span><p>An importer discovers a valuation error understating dutiable assists over three years, causing $900,000 in lost duties. Absent disclosure, a gross-negligence finding could reach 4× = $3.6M in penalties plus the duties. A valid prior disclosure generally limits exposure to the ~$900k in duties plus interest and a capped penalty tied to interest. The disclosure decision is often a multi-million-dollar one, and it is time-sensitive because it must precede CBP’s knowledge of the violation.</p></div>',
+ mistakes:['Assuming the broker, not the importer, holds the legal risk.',
+ 'Sitting on a known error and losing prior-disclosure protection.',
+ 'Missing the 180-day protest window after liquidation.',
+ 'Poor recordkeeping — unable to reconstruct the basis for entries during an audit.',
+ 'Treating a CF-28 as routine paperwork rather than an early warning.'],
+ best:['Institutionalize reasonable care: written procedures, ruling requests, sign-offs.',
+ 'Keep the five-year record trail organized and retrievable per entry.',
+ 'Run periodic internal reviews (mock Focused Assessment) to find errors first.',
+ 'Have a standing prior-disclosure decision protocol.',
+ 'Calendar liquidation and protest deadlines automatically.'],
+ checklist:['Written compliance manual with reasonable-care procedures',
+ 'Binding-ruling policy for uncertain classifications/valuations',
+ 'Five-year recordkeeping system mapped to the (a)(1)(A) list',
+ 'CF-28/CF-29 response playbook and owner',
+ 'Liquidation and protest deadline tracking',
+ 'Prior-disclosure decision protocol and template',
+ 'Periodic internal audit / self-testing schedule'],
+ ai:['Continuous transaction monitoring to detect classification/value drift across entries',
+ 'Automated liquidation and protest-deadline calendaring from ACE data',
+ 'NLP triage of CF-28/CF-29 notices and draft responses',
+ 'Duty-loss quantification tooling to support prior-disclosure decisions',
+ 'Audit-readiness dashboards mirroring CBP Focused Assessment criteria'],
+ review:['State the reasonable-care standard and three ways an importer demonstrates it.',
+ 'Compare the § 1592 penalty ceilings for negligence, gross negligence, and fraud.',
+ 'How does a valid prior disclosure change exposure, and why is timing critical?',
+ 'What triggers the 180-day protest clock, and what can be challenged?',
+ 'What must a five-year recordkeeping system be able to reconstruct?'],
+ sources:[['19 U.S.C. § 1592 — Penalties','https://uscode.house.gov/'],
+ ['19 U.S.C. § 1484 — Entry / reasonable care','https://uscode.house.gov/'],
+ ['CBP — Reasonable Care (Informed Compliance)','https://www.cbp.gov/trade/rulings/informed-compliance-publications'],
+ ['CBP — Prior Disclosure','https://www.cbp.gov/trade/priority-issues/trade-enforcement'],
+ ['19 C.F.R. Part 163 — Recordkeeping','https://www.ecfr.gov/current/title-19/chapter-I/part-163']]
+}},
+
+{roman:'IV',short:'Customs Brokerage Operations',title:'Customs Brokerage Operations',
+ subtitle:'The daily mechanics of clearing cargo: ACE entry filing, entry types, bonds, ISF, release, liquidation, and the operational SOPs that scale.',
+ c:{
+ objectives:['Walk an entry from cargo arrival to liquidation and name every touchpoint',
+ 'Select the correct entry type and bond for a given shipment',
+ 'File and manage ISF, entry, and entry summary within statutory timelines',
+ 'Design SOPs and QA controls that keep error rates low at volume',
+ 'Manage the powers of attorney, permits, and compliance obligations of the brokerage itself'],
+ context:'<p>Operations are the engine room. Advisory sells the strategy, but the brokerage lives or dies on filing accurate entries on time, every time, at scale. Operational excellence is also a compliance control: most penalties trace to sloppy execution, not exotic legal questions. And it is where technology leverage is highest — the marginal cost of a well-automated entry trends toward zero.</p>',
+ terms:[['ACE','Automated Commercial Environment — CBP’s single-window electronic system for filing entries, manifests, and PGA data.'],
+ ['Entry type','The category of entry (01 consumption, 03 AD/CVD, 06 FTZ, 11 informal, 23 TIB, etc.) that drives processing.'],
+ ['Customs bond','A financial guarantee (single-entry or continuous) that duties/penalties will be paid; continuous bonds are typically 10% of prior-year duties/taxes/fees, min $50,000.'],
+ ['ISF (10+2)','Importer Security Filing: 10 data elements from the importer + 2 from the carrier, due 24 hours before ocean lading.'],
+ ['Power of attorney (POA)','Authorization from the importer allowing the broker to transact customs business on its behalf.'],
+ ['Entry summary (CF 7501)','The detailed declaration of classification, value, and duties, filed within 10 working days of release.'],
+ ['Liquidation','CBP’s final duty determination, generally within 314 days; can be extended or suspended (e.g., for AD/CVD).'],
+ ['ABI','Automated Broker Interface — the EDI channel brokers use to transmit to ACE.']],
+ legal:'<p>Operations are governed by 19 C.F.R. Part 141 (entry), Part 142 (entry process), Part 113 (bonds), Part 149 (ISF), and Part 111 (broker conduct, including supervision, POA validation, and the duty to advise clients and correct errors). ISF non-compliance carries liquidated damages up to $5,000 per violation. Brokers must exercise “responsible supervision and control” over customs business and validate the identity of clients (the “know your customer” obligations reinforced in the 2022 broker modernization rule).</p><div class="banner"><b>Current note (July 2026):</b> The de minimis (§ 321) exemption was <b>suspended for all countries</b> effective Aug 29, 2025 (EO 14324). Section 321 manifest filings are rejected in ACE; formerly de minimis shipments now require a formal or appropriate informal entry by a qualified party — a major operational shift for e-commerce and small-parcel flows.</div>',
+ explain:'<p><b>The clearance clock.</b> For ocean, ISF is due 24 hours before lading. Entry can be filed before arrival; goods are released after CBP accepts the entry and any exam. The <b>entry summary (7501)</b> with duties is due within 10 working days of release. CBP then <b>liquidates</b> (finalizes duties), usually within 314 days, which starts the 180-day protest window.</p><p><b>Bonds</b> are mandatory for most commercial entries. High-volume importers use a <b>continuous bond</b> (covers all entries for a year, sized to ~10% of annual duties/taxes/fees, $50k minimum); occasional importers use <b>single-entry bonds</b>. Insufficient bond amounts trigger “bond stacking”/insufficiency notices — a live issue as tariffs raise duty totals.</p><p><b>The brokerage’s own compliance</b> matters as much as the client’s: valid POAs, KYC, responsible supervision, accurate ABI transmissions, and the new continuing-education obligation for licensed brokers.</p>',
+ workflowIntro:'<p>Standard consumption-entry workflow (ocean):</p>',
+ workflow:['Onboard client: validate identity (KYC), obtain and verify POA, set up bond.',
+ 'Receive booking/ISF data; file ISF ≥24 hours before vessel lading.',
+ 'Receive commercial documents; classify, value, and determine origin.',
+ 'Transmit entry via ABI to ACE before/at arrival; include PGA data as required.',
+ 'Respond to any CBP exam or hold; secure cargo release.',
+ 'File entry summary (7501) and pay estimated duties within 10 working days.',
+ 'Deliver cargo; archive records (5 years).',
+ 'Monitor for CF-28/29; track liquidation; file post-summary corrections or protests as needed.'],
+ examples:'<div class="case"><span class="lbl">Case study — bond insufficiency under higher tariffs</span><p>An importer’s annual duty spend jumped from $1.8M to $6M when new Section 232 codes hit its product line. Its $200k continuous bond became insufficient (should be ~$600k+). CBP issued an insufficiency notice; unaddressed, it would freeze the importer’s ability to clear cargo. The operational fix: proactively recompute bond sizing whenever a client’s tariff exposure changes materially — a monitoring task ripe for automation.</p></div>',
+ mistakes:['Missing the ISF 24-hour deadline (liquidated damages up to $5,000/violation).',
+ 'Under-sized continuous bonds after tariff increases.',
+ 'Filing entry summary late or with unreconciled data.',
+ 'Accepting invalid or stale POAs; weak KYC.',
+ 'No standardized QA check before ABI transmission.'],
+ best:['Automate deadline management (ISF, 7501, liquidation) from booking data.',
+ 'Recompute bond adequacy on a schedule and on tariff-change events.',
+ 'Two-step QA (classification/value review) before transmission on flagged entries.',
+ 'Maintain a clean POA + KYC file for every active importer.',
+ 'Reconcile invoice/packing list/B/L automatically and flag exceptions.'],
+ checklist:['Valid POA on file and verified',
+ 'KYC completed per broker-modernization requirements',
+ 'Bond type and amount confirmed adequate for current duty spend',
+ 'ISF filed ≥24h before lading (ocean)',
+ 'Classification, value, origin, and PGA data verified',
+ 'Entry transmitted and release obtained',
+ 'Entry summary + duties filed within 10 working days',
+ 'Records archived; liquidation and protest dates calendared'],
+ ai:['Straight-through processing: auto-populate entries from parsed documents with human review only on exceptions',
+ 'Predictive exam-risk scoring to pre-stage documentation',
+ 'Automated bond-sufficiency monitoring tied to live duty spend',
+ 'Deadline orchestration (ISF/7501/liquidation) with escalation',
+ 'Post-summary-correction candidate detection from liquidation data'],
+ review:['Sequence ISF, entry, entry summary, and liquidation with their deadlines.',
+ 'When is a single-entry vs. continuous bond appropriate, and how is a continuous bond sized?',
+ 'What operationally changed when de minimis was suspended in 2025?',
+ 'What are the brokerage’s own compliance duties beyond filing accurate entries?'],
+ sources:[['CBP — ACE (Automated Commercial Environment)','https://www.cbp.gov/trade/automated'],
+ ['19 C.F.R. Part 113 — Customs bonds','https://www.ecfr.gov/current/title-19/chapter-I/part-113'],
+ ['CBP — Importer Security Filing (10+2)','https://www.cbp.gov/border-security/ports-entry/cargo-security/importer-security-filing-102'],
+ ['CBP — Suspension of duty-free de minimis (fact sheet)','https://www.cbp.gov/trade/basic-import-export/de-minimis'],
+ ['19 C.F.R. Part 141 — Entry of merchandise','https://www.ecfr.gov/current/title-19/chapter-I/part-141']]
+}},
+
+{roman:'V',short:'HTS Classification',title:'HTS Classification',
+ subtitle:'The discipline of assigning the correct 10-digit HTSUS code using the General Rules of Interpretation, notes, and CBP rulings.',
+ c:{
+ objectives:['Navigate the structure of the HTSUS: chapters, headings, subheadings, and statistical suffixes',
+ 'Apply the six General Rules of Interpretation (GRIs) in order',
+ 'Use Section/Chapter notes, the ENs, and CROSS rulings correctly',
+ 'Classify composite, unassembled, and multi-function goods defensibly',
+ 'Build and maintain a classification database with an audit trail'],
+ context:'<p>Classification is the master key: it determines the duty rate, eligibility for FTAs and special programs, PGA flags, quota, and AD/CVD applicability. It is the single most consequential and most litigated technical decision in customs, and the one where advisory expertise is most billable. A defensible classification process is the foundation of reasonable care.</p>',
+ terms:[['HTSUS','Harmonized Tariff Schedule of the United States — the U.S. 10-digit implementation of the HS, published by the USITC.'],
+ ['GRI','General Rules of Interpretation — six sequential rules that govern all classification.'],
+ ['Heading / Subheading','4-digit heading and 6-digit subheading (globally harmonized); digits 7–10 are U.S. statistical.'],
+ ['Section/Chapter notes','Legally binding text that defines scope, inclusions, and exclusions — read before the headings.'],
+ ['Explanatory Notes (ENs)','WCO’s official interpretive commentary; persuasive, not binding, in the U.S.'],
+ ['GRI 3(b) — essential character','Tie-breaker for composite goods: classify by the component giving the good its essential character.'],
+ ['CROSS','CBP’s Customs Rulings Online Search System — searchable database of binding rulings.'],
+ ['Binding ruling','A pre-import classification/valuation/origin determination CBP is bound to honor (19 C.F.R. Part 177).']],
+ legal:'<p>The HTSUS is enacted law (based on the HS Convention). The <b>GRIs are the legally mandated method</b> and must be applied in order:</p><ol><li><b>GRI 1</b> — classify by the terms of the headings and the Section/Chapter notes (this resolves most goods).</li><li><b>GRI 2</b> — (a) incomplete/unassembled goods with essential character of the whole; (b) mixtures/combinations of a material.</li><li><b>GRI 3</b> — when two+ headings apply: (a) most specific description; (b) essential character; (c) last in numerical order.</li><li><b>GRI 4</b> — goods most akin (rarely used).</li><li><b>GRI 5</b> — cases/containers and packing.</li><li><b>GRI 6</b> — the same rules apply at the subheading level.</li></ol><p>Binding rulings under 19 C.F.R. Part 177 give certainty; CROSS shows how CBP has ruled on similar goods. Classification decisions are protestable and litigated at the Court of International Trade.</p>',
+ explain:'<p><b>Method beats intuition.</b> The disciplined sequence is: (1) understand the product physically and functionally; (2) read the relevant Section and Chapter notes for exclusions <i>first</i>; (3) find candidate headings under GRI 1; (4) if more than one applies, work GRI 3 in order — specificity, then essential character, then last-in-order; (5) resolve the subheading under GRI 6; (6) append the U.S. statistical suffix. Document the reasoning at each step — that record is the reasonable-care defense.</p><p><b>The hard cases</b> are composite/multifunction goods (a machine that does two things), sets put up for retail sale, unassembled kits, and parts vs. accessories. These are where essential-character analysis and rulings matter, and where a firm’s documented methodology becomes IP.</p>',
+ workflowIntro:'<p>Classification decision workflow:</p>',
+ workflow:['Gather product facts: composition, function, how it works, condition as imported.',
+ 'Read applicable Section and Chapter notes; screen for exclusions.',
+ 'Identify candidate headings under GRI 1.',
+ 'If one heading clearly applies, proceed; if multiple, apply GRI 3(a) then (b) then (c).',
+ 'Determine the 6-digit subheading via GRI 6, then the 10-digit statistical suffix.',
+ 'Check CROSS for consistent rulings; consider a binding ruling if uncertain or high-value.',
+ 'Record the reasoning, sources, and date; store in the classification database.',
+ 'Re-review on HS revisions, product changes, or new rulings.'],
+ examples:'<div class="case"><span class="lbl">Case study — essential character (GRI 3(b))</span><p>A retail gift set contains a stainless steel travel mug, a bag of coffee, and a cloth pouch. No single heading covers the set, so GRI 3(b) applies: which component gives the set its essential character? Analysis of value, bulk, and consumer purpose points to the mug. The set classifies as the mug’s heading. Documenting the value/role analysis is what makes the call defensible if CBP disagrees.</p></div><div class="case"><span class="lbl">Case study — parts vs. article</span><p>A specialized bracket could be a “part” of a machine (classified with the machine per Section XVI notes) or an “article of iron/steel” (Chapter 73). The Section notes and whether it is “suitable for use solely or principally” with the machine drive the answer — and a several-point duty-rate difference.</p></div>',
+ mistakes:['Skipping Section/Chapter notes and jumping straight to a heading.',
+ 'Applying GRI 3 out of order or without documenting essential-character reasoning.',
+ 'Copying a competitor’s or supplier’s code without independent analysis.',
+ 'Never revisiting codes after HS revisions or product redesigns.',
+ 'No written audit trail — fatal in a Focused Assessment.'],
+ best:['Follow the GRIs in strict order and write down the reasoning.',
+ 'Search CROSS for analogous rulings; align or distinguish deliberately.',
+ 'Request binding rulings for high-volume, high-value, or ambiguous goods.',
+ 'Maintain a versioned classification database with sources and dates.',
+ 'Schedule reclassification reviews on each HS revision cycle.'],
+ checklist:['Product facts documented (composition, function, condition)',
+ 'Section and Chapter notes reviewed for exclusions',
+ 'Candidate headings identified under GRI 1',
+ 'GRI 3 analysis documented where multiple headings apply',
+ 'Subheading and statistical suffix confirmed',
+ 'CROSS checked; ruling obtained if warranted',
+ 'Reasoning and sources archived in classification DB'],
+ ai:['LLM-assisted candidate-heading generation with GRI-structured reasoning and citations',
+ 'Semantic search over CROSS rulings to find analogous determinations',
+ 'Bulk reclassification screening at HS revisions',
+ 'Consistency checking across a client’s catalog to flag conflicting codes',
+ 'Human-in-the-loop review queues for low-confidence classifications'],
+ review:['State the six GRIs and the order in which they are applied.',
+ 'When do you reach GRI 3(b), and how do you determine essential character?',
+ 'What legal weight do Chapter notes vs. Explanatory Notes carry in the U.S.?',
+ 'When is a binding ruling worth requesting?',
+ 'What must a defensible classification audit trail contain?'],
+ sources:[['USITC — HTSUS (official schedule)','https://hts.usitc.gov/'],
+ ['CBP — CROSS rulings search','https://rulings.cbp.gov/'],
+ ['General Rules of Interpretation (HTSUS General Notes)','https://hts.usitc.gov/'],
+ ['19 C.F.R. Part 177 — Administrative rulings','https://www.ecfr.gov/current/title-19/chapter-I/part-177'],
+ ['WCO — Explanatory Notes','https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature.aspx']]
+}},
+
+{roman:'VI',short:'Customs Valuation',title:'Customs Valuation',
+ subtitle:'Determining the dutiable value of imported goods under the transaction-value method and its five fallbacks — including assists, additions, and related-party rules.',
+ c:{
+ objectives:['Apply the WTO/U.S. valuation hierarchy in order',
+ 'Build transaction value: what to add, what to exclude',
+ 'Handle related-party transactions and the circumstances-of-sale / test-value analyses',
+ 'Identify assists, royalties, and proceeds that must be added to value',
+ 'Recognize when transaction value is unusable and select the correct alternative'],
+ context:'<p>Value multiplies the duty rate, so valuation errors scale directly into liability or savings. It is subtler than classification because much of the exposure hides off the invoice — assists, tooling, royalties, packing, and related-party pricing. Valuation is a premier advisory service precisely because clients routinely get it wrong in both directions, and because legitimate structuring (e.g., first-sale) can cut duties substantially.</p>',
+ terms:[['Transaction value','The price actually paid or payable for the goods when sold for export to the U.S., plus statutory additions — the primary method.'],
+ ['Price paid or payable','Total payment made or to be made by the buyer to/for the benefit of the seller.'],
+ ['Assist','Something the buyer provides free or at reduced cost for use in producing the goods (materials, tooling, dies, engineering done abroad) — added to value.'],
+ ['Statutory additions','Packing costs, selling commissions, assists, royalties/license fees, and proceeds of resale accruing to the seller.'],
+ ['Related parties','Buyer and seller linked by ownership/control; requires proof the relationship did not influence price.'],
+ ['First sale','Valuing a multi-tier sale on the earlier (factory-to-middleman) price rather than the higher middleman-to-importer price — a legitimate duty-reduction structure.'],
+ ['Deductive / Computed value','Fallback methods based on U.S. resale price (deductive) or cost of production plus profit (computed).']],
+ legal:'<p>U.S. valuation (19 U.S.C. § 1401a) implements the <b>WTO Customs Valuation Agreement</b> and applies six methods <b>in strict order</b>: (1) transaction value; (2) transaction value of identical merchandise; (3) transaction value of similar merchandise; (4) deductive value; (5) computed value; (6) fallback/derived. You may not skip to a later method while an earlier one applies (though the importer may elect to swap the order of deductive and computed). <b>Additions</b> to transaction value are enumerated in § 1401a(b)(1): packing, commissions, assists, royalties/license fees related to the goods and required as a condition of sale, and proceeds of subsequent resale accruing to the seller. Certain costs are <b>excludable</b> if identified separately (international freight/insurance under proper builds, post-importation construction, U.S. duties).</p>',
+ explain:'<p><b>Start from the price paid or payable, then adjust.</b> The invoice price is the beginning, not the end. Add the statutory items that are not already included; ensure freight/insurance are handled per the Incoterm and value build. The most common misses are <b>assists</b> (buyer-supplied molds, components, or foreign engineering) and <b>royalties</b> tied to the goods.</p><p><b>Related-party pricing</b> is scrutinized: the price is acceptable only if the relationship did not influence it, demonstrated by the <b>circumstances of sale</b> (price set as it would be for unrelated buyers, or consistent with the seller’s normal pricing/profit) or by comparison to <b>test values</b>. Transfer-pricing studies and customs value must be reconciled — a frequent audit flashpoint.</p><p><b>First-sale</b> is the flagship savings play: in a factory → trading company → U.S. importer chain, the earlier bona fide sale for export can be the dutiable value, cutting the base. It requires documentary proof of a genuine sale for export at the first tier.</p>',
+ workflowIntro:'<p>Valuation determination workflow:</p>',
+ workflow:['Confirm there is a bona fide sale for export to the U.S.',
+ 'Establish the price paid or payable and the Incoterm/build.',
+ 'Screen for statutory additions: packing, commissions, assists, royalties, proceeds.',
+ 'Screen for excludable costs (freight/insurance, post-import costs, U.S. duties) if separately identified.',
+ 'If parties are related, run circumstances-of-sale or test-value analysis.',
+ 'If transaction value is unusable, apply the next method in order.',
+ 'Consider first-sale or other structuring opportunities and document them.',
+ 'Reconcile with transfer pricing; archive the valuation memo.'],
+ examples:'<div class="case"><span class="lbl">Case study — hidden assist</span><p>A U.S. importer ships $400k of injection molds to its overseas supplier for free, then imports parts made with them. The molds are an <b>assist</b> whose value must be apportioned into the dutiable value of the parts. Omitting it understated value for years — a valuation error that, once found, triggers the prior-disclosure analysis from Volume III.</p></div><div class="case"><span class="lbl">Case study — first-sale savings</span><p>Goods are sold factory→trading company at $60/unit and trading company→importer at $80/unit. Qualifying for first-sale values duties on $60, a 25% reduction in the dutiable base. On $10M of imports at a 10% rate, that is roughly $200k/year saved — the kind of quantified outcome that justifies an advisory fee.</p></div>',
+ mistakes:['Treating the invoice price as the final dutiable value.',
+ 'Omitting assists (tooling, molds, foreign engineering) and royalties.',
+ 'Accepting related-party prices without a circumstances-of-sale analysis.',
+ 'Freight/insurance handled inconsistently with the Incoterm.',
+ 'Customs value and transfer-pricing value that contradict each other.'],
+ best:['Build value from price-paid + statutory additions, documented item by item.',
+ 'Maintain an assists register per supplier program.',
+ 'Prepare a related-party valuation memo and reconcile with transfer pricing.',
+ 'Evaluate first-sale and other structures where supply chains are multi-tier.',
+ 'Keep a valuation memo per program as the reasonable-care record.'],
+ checklist:['Bona fide sale for export confirmed',
+ 'Price paid/payable and Incoterm build established',
+ 'Statutory additions screened (packing, commissions, assists, royalties, proceeds)',
+ 'Excludable costs separately identified and supported',
+ 'Related-party analysis completed if applicable',
+ 'Valuation method hierarchy respected',
+ 'First-sale / structuring opportunities evaluated',
+ 'Valuation memo archived and TP-reconciled'],
+ ai:['Assist and royalty detection by mining AP, engineering, and licensing records',
+ 'Related-party pricing analytics against test values',
+ 'First-sale opportunity screening across multi-tier supply chains',
+ 'Automated reconciliation of customs value with transfer-pricing documentation',
+ 'Valuation-memo generation with source citations'],
+ review:['List the six valuation methods in order and the one exception to the ordering.',
+ 'What are the statutory additions to transaction value?',
+ 'How does an importer support a related-party price?',
+ 'Explain the first-sale rule and when it produces savings.',
+ 'Give three examples of assists.'],
+ sources:[['19 U.S.C. § 1401a — Value','https://uscode.house.gov/'],
+ ['WTO — Customs Valuation Agreement','https://www.wto.org/english/tratop_e/cusval_e/cusval_e.htm'],
+ ['CBP — Customs Valuation Encyclopedia','https://www.cbp.gov/trade/rulings/informed-compliance-publications'],
+ ['CBP — Determining the Acceptability of Transaction Value for Related Party Transactions (ICP)','https://www.cbp.gov/trade/rulings/informed-compliance-publications']]
+}},
+
+{roman:'VII',short:'Country of Origin',title:'Country of Origin',
+ subtitle:'Determining where a good is “from” for duty, marking, FTA, and trade-remedy purposes — non-preferential vs. preferential origin and substantial transformation.',
+ c:{
+ objectives:['Distinguish non-preferential and preferential rules of origin and when each applies',
+ 'Apply the substantial-transformation test and tariff-shift rules',
+ 'Determine correct country-of-origin marking',
+ 'Qualify goods under FTAs (e.g., USMCA) using PSRs and RVC',
+ 'Recognize origin-driven exposure to Section 301/232 and forced-labor enforcement'],
+ context:'<p>Origin has become the highest-stakes origin-adjacent question in trade because tariffs are now country-specific and stacked. Whether a good is “Chinese” or “Vietnamese” can swing the duty rate by tens of points and can determine FTA eligibility, marking, quota, and forced-labor (UFLPA) exposure. Origin engineering — legitimately shifting where substantial transformation occurs — is a core advisory service in the current environment.</p>',
+ terms:[['Non-preferential origin','Default origin for marking, trade remedies (301/232/AD-CVD), quotas, and government procurement.'],
+ ['Preferential origin','Origin under a specific FTA/program that confers reduced/zero duty; governed by that agreement’s rules.'],
+ ['Substantial transformation','The common-law test: origin is where processing creates a new article with a distinct name, character, or use.'],
+ ['Tariff shift','A rule that confers origin when non-originating inputs change tariff classification by a defined amount.'],
+ ['Regional value content (RVC)','A percentage-of-value threshold that inputs from the region must meet (e.g., USMCA).'],
+ ['Product-specific rule (PSR)','The per-HS-code origin rule within an FTA.'],
+ ['Marking','19 U.S.C. § 1304 requirement that imported articles be marked with country of origin for the ultimate purchaser.'],
+ ['UFLPA','Uyghur Forced Labor Prevention Act — rebuttable presumption that goods with Xinjiang nexus are inadmissible.']],
+ legal:'<p>Two regimes coexist. <b>Non-preferential origin</b> uses the judicial <b>substantial-transformation</b> test (and, for some purposes, the § 102 tariff-shift rules and textile rules in 19 C.F.R. §§ 102.21–102.22). <b>Preferential origin</b> follows each agreement’s specific rules — for USMCA, the PSRs, tariff-shift, RVC (transaction-value or net-cost methods), and de minimis in Chapter 4 of the agreement. <b>Marking</b> is mandated by § 1304 and Part 134. Origin also determines exposure to <b>Section 301</b> (China), <b>Section 232</b>, AD/CVD orders, and <b>UFLPA</b> (which shifts the burden to the importer to prove no forced labor). Mere assembly or minor processing generally does not confer origin; the analysis is fact-specific and heavily ruled-upon.</p>',
+ explain:'<p><b>Ask the purpose first.</b> “What is the origin?” has no single answer — it depends on whether you’re marking the box, claiming USMCA, or determining Section 301 exposure. The same good can be “U.S. origin for marking” yet “Chinese for 301” if the 301-relevant test differs.</p><p><b>Substantial transformation</b> turns on whether processing creates a new “name, character, or use.” Assembling finished components usually is not enough; transforming inputs into a functionally new article usually is. The line is drawn case by case in CBP rulings and CIT decisions — which is why rulings are gold.</p><p><b>Origin engineering</b> is the legitimate practice of restructuring sourcing/production so that substantial transformation occurs in a favorable country. It must be real (actual processing that meets the test), documented, and defensible — not mere transshipment, which is fraud.</p>',
+ workflowIntro:'<p>Origin determination workflow:</p>',
+ workflow:['Define the purpose (marking, FTA claim, 301/232, procurement) — it sets the applicable rule.',
+ 'Map the bill of materials with each input’s origin and HS code.',
+ 'For non-preferential: apply substantial transformation (and § 102 rules for textiles/NAFTA-legacy contexts).',
+ 'For preferential: locate the PSR; test tariff shift and/or RVC; apply de minimis.',
+ 'Determine marking obligations and method.',
+ 'Screen for UFLPA / forced-labor and AD/CVD/301 exposure by origin.',
+ 'Document the determination and retain supporting records (BOM, affidavits, cost data).',
+ 'Consider a binding origin ruling for high-stakes determinations.'],
+ examples:'<div class="case"><span class="lbl">Case study — assembly is not transformation</span><p>Chinese-origin components are shipped to Vietnam and merely screwed together into a finished appliance. CBP rules the simple assembly does not substantially transform the parts; origin remains China — so Section 301 duties apply despite the Vietnam label. Legitimate origin shifting would require meaningful manufacturing in Vietnam that creates a new article.</p></div><div class="case"><span class="lbl">Case study — USMCA qualification</span><p>An auto part with mixed-origin inputs meets its PSR via a tariff shift plus 65% net-cost RVC. Properly documented with a USMCA certification, it enters duty-free. Failing to keep the RVC calculation and supplier data would forfeit the claim on audit.</p></div>',
+ mistakes:['Assuming one origin answer for all purposes.',
+ 'Equating the shipping country or final-assembly country with origin.',
+ 'Claiming FTA preference without the PSR/RVC calculation and records.',
+ 'Confusing legitimate origin engineering with illegal transshipment.',
+ 'Ignoring UFLPA/forced-labor traceability until cargo is detained.'],
+ best:['Determine origin per purpose, and document each separately.',
+ 'Maintain BOM-level origin and cost data for every product.',
+ 'Keep FTA qualification worksheets and supplier certifications audit-ready.',
+ 'Build supply-chain traceability for forced-labor compliance proactively.',
+ 'Use binding rulings for high-value origin positions.'],
+ checklist:['Purpose of the origin determination identified',
+ 'BOM with input origins and HS codes assembled',
+ 'Substantial-transformation or FTA PSR analysis completed',
+ 'RVC/tariff-shift worksheet retained (if preferential)',
+ 'Marking requirements determined',
+ 'UFLPA / AD-CVD / 301 exposure screened',
+ 'Supporting records archived; ruling obtained if warranted'],
+ ai:['BOM ingestion and automated tariff-shift/RVC calculation',
+ 'Origin scenario modeling for sourcing decisions (“what if we assemble in X”)',
+ 'Supply-chain traceability and forced-labor risk scoring',
+ 'Rulings search to benchmark substantial-transformation positions',
+ 'Certification generation and supplier-solicitation workflows'],
+ review:['How do non-preferential and preferential origin rules differ in purpose and method?',
+ 'State the substantial-transformation test and why simple assembly usually fails it.',
+ 'What are the tariff-shift and RVC elements of an FTA PSR?',
+ 'How does origin drive Section 301 and UFLPA exposure?',
+ 'Where is the line between origin engineering and transshipment?'],
+ sources:[['19 U.S.C. § 1304 — Marking','https://uscode.house.gov/'],
+ ['19 C.F.R. Part 102 — Rules of origin','https://www.ecfr.gov/current/title-19/chapter-I/part-102'],
+ ['CBP — USMCA','https://www.cbp.gov/trade/priority-issues/trade-agreements/free-trade-agreements/USMCA'],
+ ['CBP — UFLPA / Forced Labor','https://www.cbp.gov/trade/forced-labor/UFLPA'],
+ ['CBP — Rules of Origin (ICP)','https://www.cbp.gov/trade/rulings/informed-compliance-publications']]
+}},
+
+{roman:'VIII',short:'Duty Optimization',title:'Duty Optimization',
+ subtitle:'The legal toolkit for reducing landed cost: FTAs, first-sale, tariff engineering, Chapter 98, drawback, FTZs, exclusions, and classification review.',
+ c:{
+ objectives:['Inventory the legal duty-reduction levers and when each applies',
+ 'Quantify savings and build a prioritized mitigation roadmap',
+ 'Apply Chapter 98 provisions, drawback, and FTA preferences',
+ 'Use tariff engineering and origin planning within legal bounds',
+ 'Package duty optimization as a repeatable, high-margin advisory offer'],
+ context:'<p>Duty optimization is the advisory service with the clearest ROI: every dollar saved is measurable and recurring. In the post-2025 environment, with stacked Section 232/301 duties and de minimis gone, the value of optimization has jumped and moved up to the CFO/board level. The advisor’s job is to run the full toolkit against a client’s entry data, quantify the opportunity, and implement defensibly.</p>',
+ terms:[['Tariff engineering','Legally designing a product (materials, condition as imported, function) so it classifies under a lower-duty heading.'],
+ ['Chapter 98','HTSUS provisions for special treatment: U.S. goods returned (9801), goods assembled abroad from U.S. components (9802), etc.'],
+ ['Duty drawback','Refund of up to 99% of duties/taxes/fees on imported goods that are subsequently exported or destroyed.'],
+ ['FTA preference','Duty reduction/elimination under a free-trade agreement for qualifying originating goods.'],
+ ['First sale','Valuing on the earlier sale in a multi-tier chain (see Volume VI).'],
+ ['Exclusion','A product-specific carve-out from a tariff action (e.g., Section 301/232 exclusion processes).'],
+ ['FTZ','Foreign-Trade Zone — duty deferral/reduction/elimination (see Volume IX).']],
+ legal:'<p>Each lever has its own legal basis: FTAs (implementing acts + agreement text), first-sale (§ 1401a case law), Chapter 98 (HTSUS + 19 C.F.R.), drawback (19 U.S.C. § 1313; TFTEA modernization; 19 C.F.R. Part 190), FTZs (19 U.S.C. § 81; 15 C.F.R. Part 400; 19 C.F.R. Part 146), and exclusion processes administered by USTR (301) or Commerce (232). All are legitimate; the boundary is between <b>avoidance</b> (legal structuring) and <b>evasion</b> (misdescription, transshipment, undervaluation — which are fraud under § 1592 and EAPA).</p><div class="banner"><b>Current note (July 2026):</b> The tariff stack is in flux — IEEPA “reciprocal” tariffs were struck down by the Supreme Court (Feb 2026); Section 122 10% surcharge is set to expire July 24, 2026 and is under appeal; the administration is rebuilding tariffs via new Section 301/232 actions. Optimization strategy must be re-run as the legal basis of specific duties shifts — including potential <b>refund</b> opportunities on invalidated tariffs.</div>',
+ explain:'<p><b>Work the levers in ROI order.</b> A typical hierarchy: (1) <b>classification review</b> — fix wrong codes (fast, often large); (2) <b>FTA qualification</b> — capture preferences you’re entitled to; (3) <b>first-sale</b> — lower the value base; (4) <b>Chapter 98</b> — recover duty on U.S. content and returns; (5) <b>tariff engineering</b> — redesign for a better heading; (6) <b>FTZ</b> — defer/eliminate on inventory and re-exports; (7) <b>drawback</b> — recover duties on exported/destroyed goods; (8) <b>exclusions/refunds</b> — pursue carve-outs and refunds on invalidated actions.</p><p><b>Quantify before you recommend.</b> Pull the client’s entry history, map duty by HS/origin/program, and model each lever’s savings and cost-to-implement. The deliverable is a prioritized roadmap with dollar figures — that is what gets funded.</p>',
+ workflowIntro:'<p>Duty-optimization engagement workflow:</p>',
+ workflow:['Extract 1–3 years of entry data (ACE/ABI) and build a duty baseline by HS, origin, and value.',
+ 'Run classification review to catch overpayments and re-rate opportunities.',
+ 'Test FTA eligibility and first-sale across the biggest duty lines.',
+ 'Screen Chapter 98, drawback, and FTZ applicability.',
+ 'Identify exclusion and refund opportunities given current litigation posture.',
+ 'Model savings vs. implementation cost; prioritize by ROI and risk.',
+ 'Implement with documentation; secure rulings where prudent.',
+ 'Monitor and re-run as tariff actions and product lines change.'],
+ examples:'<div class="case"><span class="lbl">Case study — stacked levers</span><p>A $40M/yr industrial importer faced a duty bill spiking under new 232 codes. The engagement: reclassification corrected two overpaid lines (–$300k/yr), first-sale cut the value base on the largest supplier (–$450k/yr), and an FTZ deferred duty on slow-moving inventory and eliminated it on re-exports (–$250k/yr cash-flow + savings). Total modeled benefit >$1M/yr against a low-six-figure fee — a clean advisory ROI story.</p></div>',
+ mistakes:['Chasing exotic strategies before fixing basic misclassifications.',
+ 'Claiming FTA preference without qualification records (audit exposure).',
+ 'Ignoring drawback because “we don’t export” — destroyed and substituted goods can qualify.',
+ 'Crossing from engineering/avoidance into evasion (transshipment, misdescription).',
+ 'One-and-done: not re-running optimization as tariffs and products change.'],
+ best:['Baseline duty from real entry data before recommending anything.',
+ 'Prioritize by quantified ROI and implementation risk.',
+ 'Keep bulletproof documentation for every claimed benefit.',
+ 'Stay strictly on the legal side of the avoidance/evasion line.',
+ 'Institutionalize monitoring so savings persist and refunds are captured.'],
+ checklist:['Entry-data baseline built (duty by HS/origin/value)',
+ 'Classification review completed',
+ 'FTA and first-sale opportunities tested',
+ 'Chapter 98 / drawback / FTZ applicability screened',
+ 'Exclusion and refund opportunities identified',
+ 'ROI-ranked roadmap with implementation plan',
+ 'Documentation and rulings secured for each lever',
+ 'Monitoring cadence established'],
+ ai:['Automated duty-baseline analytics from entry data',
+ 'Opportunity detection across all levers with savings estimates',
+ 'Drawback candidate matching (import↔export/destruction records)',
+ 'FTA qualification automation and certificate management',
+ 'Tariff-action monitoring with refund-eligibility alerts'],
+ review:['Rank the duty-optimization levers by typical ROI and explain why.',
+ 'How does first-sale interact with classification and FTA levers?',
+ 'What is the legal line between tariff engineering and evasion?',
+ 'Why is entry-data baselining the first step of any optimization engagement?',
+ 'How does the 2026 tariff-litigation posture create refund opportunities?'],
+ sources:[['19 U.S.C. § 1313 — Drawback','https://uscode.house.gov/'],
+ ['CBP — Drawback (Part 190)','https://www.cbp.gov/trade/programs-administration/entry-summary/drawback'],
+ ['HTSUS Chapter 98','https://hts.usitc.gov/'],
+ ['USTR — Section 301 investigations/exclusions','https://ustr.gov/'],
+ ['CRS — Presidential 2025 Tariff Actions: Timeline and Status','https://www.congress.gov/crs-product/R48549']]
+}},
+
+{roman:'IX',short:'Foreign Trade Zones',title:'Foreign-Trade Zones (FTZs)',
+ subtitle:'Using designated U.S. zones to defer, reduce, or eliminate duties and to gain supply-chain and cash-flow advantages.',
+ c:{
+ objectives:['Explain how an FTZ changes when and whether duty is owed',
+ 'Distinguish privileged vs. non-privileged foreign status and the inverted-tariff benefit',
+ 'Compare general-purpose zones and subzones and the activation process',
+ 'Quantify FTZ benefits (deferral, elimination, MPF savings, logistics)',
+ 'Identify when an FTZ is and is not worth it'],
+ context:'<p>FTZs are one of the most underused duty levers among mid-market importers, partly because they sound complex. In reality they are a powerful cash-flow and duty tool: goods admitted to a zone are treated as outside U.S. customs territory for duty purposes until they enter U.S. commerce. For importers with high duty spend, inventory, re-exports, or manufacturing, an FTZ can save real money and materially improve working capital — which makes FTZ feasibility studies a valuable advisory product.</p>',
+ terms:[['Foreign-Trade Zone','A secure area, legally outside CBP territory for duty purposes, where goods can be stored/manufactured with duty deferral or reduction.'],
+ ['General-purpose zone','A shared zone (often at ports/industrial parks) serving multiple users.'],
+ ['Subzone','A zone designated for a single company’s specific site/operation.'],
+ ['Privileged foreign (PF) status','Locks in the HTS classification/rate at admission — used to preserve a lower rate before processing.'],
+ ['Non-privileged foreign (NPF) status','Duty rate determined at entry into U.S. commerce — enables the inverted-tariff benefit.'],
+ ['Inverted tariff','When finished goods have a lower duty rate than their imported components; NPF status lets the manufacturer pay the finished-good rate.'],
+ ['Weekly entry','FTZ users file one entry per week instead of per shipment — major MPF and admin savings.'],
+ ['MPF','Merchandise Processing Fee — capped per entry; weekly entry can dramatically cut total MPF.']],
+ legal:'<p>FTZs are authorized by the <b>Foreign-Trade Zones Act (19 U.S.C. § 81a–u)</b>, administered by the <b>FTZ Board</b> (Commerce; 15 C.F.R. Part 400) with CBP oversight of operations (19 C.F.R. Part 146). Manufacturing/production in a zone requires specific FTZ Board authorization. Note that certain trade-remedy duties (e.g., Section 232/301 and AD/CVD) are generally <b>not</b> eliminable via FTZ — merchandise subject to them is typically admitted in <b>privileged foreign</b> status and pays those duties on entry, so the inverted-tariff benefit does not apply to them. FTZ benefits therefore must be modeled against the specific duty stack on the client’s goods.</p>',
+ explain:'<p><b>The core mechanics.</b> Admit goods to the zone with no duty due. Duty is owed only when goods enter U.S. commerce; goods re-exported from the zone never incur U.S. duty. This yields: <b>deferral</b> (cash-flow benefit on inventory), <b>elimination</b> (on re-exports, scrap, and waste), <b>inverted-tariff</b> savings (manufacture components into a lower-rate finished good under NPF status), and <b>administrative</b> savings (weekly entry cuts MPF and filing overhead).</p><p><b>PF vs. NPF is the key choice.</b> Use privileged foreign to lock a favorable rate before processing (or when goods carry non-eliminable remedy duties); use non-privileged foreign to capture the inverted-tariff benefit when the finished good’s rate is lower. Getting this wrong forfeits the benefit.</p><p><b>When it’s worth it:</b> high duty spend, significant inventory holding, meaningful re-exports, or manufacturing with an inverted tariff. When it’s not: low duty spend, fast-turn inventory, or goods dominated by non-eliminable 232/301/AD-CVD duties.</p>',
+ workflowIntro:'<p>FTZ feasibility-to-activation workflow:</p>',
+ workflow:['Model current duty, MPF, and inventory-carrying costs from entry data.',
+ 'Assess benefit drivers: deferral, re-export elimination, inverted tariff, weekly entry.',
+ 'Net out non-eliminable remedy duties (232/301/AD-CVD) to get true savings.',
+ 'Choose zone structure: join a general-purpose zone or pursue a subzone.',
+ 'Obtain FTZ Board authorization (and production authority if manufacturing).',
+ 'Activate with CBP; implement inventory control and recordkeeping systems.',
+ 'Operate: admit goods, elect PF/NPF appropriately, file weekly entries.',
+ 'Audit and reconcile zone inventory continuously.'],
+ examples:'<div class="case"><span class="lbl">Case study — inverted tariff manufacturing</span><p>A manufacturer imports components dutiable at 5–8% and produces a finished good dutiable at 2.5%. Operating in an FTZ under NPF status, it pays the 2.5% finished-good rate on the value entering U.S. commerce, saving several points across millions in components — plus weekly-entry MPF savings. Because none of the inputs carry 232/301 duties, the inverted-tariff benefit is fully available.</p></div><div class="case"><span class="lbl">Case study — re-export elimination</span><p>A distributor imports into a zone and re-exports 30% of volume to Latin America. Duty on that 30% is eliminated entirely (never enters U.S. commerce), and duty on the rest is deferred until sale — a working-capital win that a feasibility study quantified before activation.</p></div>',
+ mistakes:['Assuming FTZs eliminate 232/301/AD-CVD duties — generally they do not.',
+ 'Choosing PF vs. NPF status incorrectly and losing the inverted-tariff benefit.',
+ 'Underestimating the inventory-control and recordkeeping burden.',
+ 'Activating without modeling whether net savings exceed setup/operating cost.',
+ 'Poor zone reconciliation — a serious CBP compliance risk.'],
+ best:['Model true net savings after non-eliminable duties before recommending.',
+ 'Match PF/NPF status to the goal (rate lock vs. inverted tariff).',
+ 'Invest in robust inventory-control software from day one.',
+ 'Use weekly entry to capture MPF and admin savings.',
+ 'Reconcile zone inventory continuously and keep audit-ready records.'],
+ checklist:['Duty/MPF/inventory baseline modeled',
+ 'Benefit drivers quantified and non-eliminable duties netted out',
+ 'Zone structure (GPZ vs. subzone) selected',
+ 'FTZ Board (and production) authorization obtained',
+ 'CBP activation completed',
+ 'Inventory-control system and SOPs in place',
+ 'PF/NPF election policy defined',
+ 'Weekly-entry process and reconciliation running'],
+ ai:['FTZ feasibility modeling from entry and inventory data',
+ 'Automated PF/NPF election recommendations per SKU',
+ 'Zone inventory reconciliation and anomaly detection',
+ 'Weekly-entry preparation and MPF-savings tracking',
+ 'Scenario tools for siting and re-export mix'],
+ review:['How does an FTZ change when duty is owed, and what are the four benefit types?',
+ 'Explain PF vs. NPF status and the inverted-tariff benefit.',
+ 'Why don’t FTZs typically eliminate Section 232/301 duties?',
+ 'What operational systems must be in place before activation?',
+ 'When is an FTZ not worth pursuing?'],
+ sources:[['19 U.S.C. § 81a–u — Foreign-Trade Zones Act','https://uscode.house.gov/'],
+ ['FTZ Board (U.S. Dept. of Commerce)','https://www.trade.gov/ftz'],
+ ['15 C.F.R. Part 400 — FTZ Board regulations','https://www.ecfr.gov/current/title-15/subtitle-B/chapter-III/subchapter-A/part-400'],
+ ['19 C.F.R. Part 146 — Foreign-Trade Zones (CBP)','https://www.ecfr.gov/current/title-19/chapter-I/part-146']]
+}},
+
+{roman:'X',short:'Export Controls',title:'Export Controls',
+ subtitle:'The other side of the border: EAR, ITAR, OFAC sanctions, licensing, screening, and building an export-compliance program.',
+ c:{
+ objectives:['Distinguish the EAR, ITAR, and OFAC regimes and which agency owns what',
+ 'Classify items (ECCN) and determine license requirements',
+ 'Screen parties, destinations, and end-uses against restricted lists',
+ 'Apply deemed-export and end-use/end-user controls',
+ 'Stand up an Export Compliance Program (ECP)'],
+ context:'<p>Trade advisory that ignores exports is half a practice. Export controls carry the most severe penalties in trade — criminal liability, denial of export privileges, and massive fines — and enforcement (BIS, DDTC, OFAC, DOJ) is intensifying, especially around China, Russia, advanced computing, and dual-use technology. Many importer clients are also exporters and re-exporters; advising them on both sides deepens the relationship and the moat.</p>',
+ terms:[['EAR','Export Administration Regulations (15 C.F.R. Parts 730–774), administered by BIS (Commerce), governing dual-use and commercial items.'],
+ ['ITAR','International Traffic in Arms Regulations (22 C.F.R. 120–130), administered by DDTC (State), governing defense articles/services on the USML.'],
+ ['OFAC','Office of Foreign Assets Control (Treasury) — economic sanctions and the SDN list.'],
+ ['ECCN','Export Control Classification Number — the EAR’s classification of an item on the CCL, driving license requirements.'],
+ ['EAR99','Catch-all for items subject to the EAR but not on the CCL; often no license required, but still screened.'],
+ ['Deemed export','Release of controlled technology/source code to a foreign national in the U.S. — treated as an export to their country.'],
+ ['Denied/Entity/SDN lists','Restricted-party lists (BIS Entity List, Denied Persons; OFAC SDN) that require screening.'],
+ ['License exception','A provision allowing export without a license if conditions are met.']],
+ legal:'<p><b>Three regimes, three owners.</b> <b>BIS/EAR</b> covers dual-use and most commercial items (Commerce). <b>DDTC/ITAR</b> covers defense articles and services on the U.S. Munitions List (State). <b>OFAC</b> administers country- and person-based sanctions (Treasury). Jurisdiction is threshold: determine which regime applies before anything else. Under the EAR, license requirements turn on the item’s <b>ECCN</b>, the <b>destination</b> (Commerce Country Chart), the <b>end-user</b>, and the <b>end-use</b>. Controls include re-exports and the <b>de minimis</b>/direct-product rules that extend U.S. jurisdiction to some foreign-made items. Penalties reach criminal fines and imprisonment plus administrative denial of export privileges.</p>',
+ explain:'<p><b>The decision tree.</b> (1) Jurisdiction — EAR, ITAR, or neither? (2) Classification — what is the ECCN (or EAR99, or USML category)? (3) Destination/end-user/end-use — do the country chart and lists require a license? (4) License exception — does one apply? (5) If a license is required, apply; if not, document the “no license required” determination. (6) Always screen all parties against restricted lists, every transaction.</p><p><b>Deemed exports</b> catch many companies off guard: sharing controlled technology with a foreign-national employee or visitor in the U.S. can require a license. <b>Sanctions</b> are strict-liability and person/country based — screening is non-negotiable and must be continuous, not one-time.</p>',
+ workflowIntro:'<p>Export transaction compliance workflow:</p>',
+ workflow:['Determine jurisdiction (EAR / ITAR / OFAC-affected).',
+ 'Classify the item (ECCN / EAR99 / USML category) and document it.',
+ 'Screen all parties against restricted-party lists.',
+ 'Check destination, end-user, and end-use controls (country chart, red flags).',
+ 'Determine license requirement; apply an exception or file for a license.',
+ 'Document the determination and retain records.',
+ 'For technology, assess deemed-export exposure for foreign nationals.',
+ 'File EEI in ACE/AES where required; monitor for regulatory changes.'],
+ examples:'<div class="case"><span class="lbl">Case study — deemed export in R&amp;D</span><p>A U.S. firm hires a foreign-national engineer who will access controlled semiconductor design technology. Even with no physical shipment, granting access is a “deemed export” to the engineer’s home country and may require a BIS license. Missing this is a common, serious violation — the fix is a screening and technology-access-control step in HR/onboarding.</p></div><div class="case"><span class="lbl">Case study — restricted-party hit</span><p>A routine sale to a new overseas distributor screens positive against the BIS Entity List. Proceeding would be a violation; the transaction is halted and escalated. Continuous, automated screening of every party on every transaction is what catches this.</p></div>',
+ mistakes:['Assuming “commercial” items aren’t controlled (EAR still applies; EAR99 still screens).',
+ 'Skipping jurisdiction analysis and misapplying ITAR vs. EAR.',
+ 'One-time party screening instead of continuous screening.',
+ 'Ignoring deemed exports for foreign-national staff and visitors.',
+ 'Overlooking re-export and direct-product rule reach.'],
+ best:['Run the jurisdiction→classification→screening decision tree on every transaction.',
+ 'Automate continuous restricted-party screening.',
+ 'Control technology access and document deemed-export determinations.',
+ 'Maintain ECCN classifications as living data tied to products.',
+ 'Keep an auditable record for every “no license required” call.'],
+ checklist:['Jurisdiction (EAR/ITAR/OFAC) determined and documented',
+ 'Item classified (ECCN/EAR99/USML) with rationale',
+ 'All parties screened against restricted lists',
+ 'Destination/end-user/end-use controls checked',
+ 'License requirement resolved (exception or application)',
+ 'Deemed-export exposure assessed for foreign nationals',
+ 'EEI/AES filed where required',
+ 'Records retained; screening set to continuous'],
+ ai:['Automated ECCN classification assistance from technical specs',
+ 'Continuous restricted-party and sanctions screening with match adjudication',
+ 'End-use/red-flag detection from transaction and open-source data',
+ 'Deemed-export tracking integrated with HR/access systems',
+ 'Regulatory-change monitoring across BIS/DDTC/OFAC'],
+ review:['Which agency and regulation govern dual-use, defense, and sanctions respectively?',
+ 'Walk the EAR license-determination decision tree.',
+ 'What is a deemed export and why is it easy to miss?',
+ 'Why must restricted-party screening be continuous?',
+ 'What are the core elements of an Export Compliance Program?'],
+ sources:[['BIS — Export Administration Regulations (EAR)','https://www.bis.doc.gov/index.php/regulations/export-administration-regulations-ear'],
+ ['DDTC — ITAR','https://www.pmddtc.state.gov/'],
+ ['OFAC — Sanctions programs and SDN list','https://ofac.treasury.gov/'],
+ ['Consolidated Screening List','https://www.trade.gov/consolidated-screening-list'],
+ ['BIS — Export Compliance Program guidelines','https://www.bis.doc.gov/index.php/compliance-a-training/export-management-a-compliance']]
+}},
+
+{roman:'XI',short:'Partner Government Agencies',title:'Partner Government Agencies (PGAs)',
+ subtitle:'The 40+ agencies whose requirements ride on the customs entry — FDA, USDA, EPA, FWS, CPSC and others — and how they are cleared through ACE.',
+ c:{
+ objectives:['Explain the PGA / single-window model and why it matters operationally',
+ 'Identify which PGA applies to a given commodity',
+ 'Prepare and transmit PGA data via ACE (PGA Message Set / DIS)',
+ 'Anticipate holds, exams, and admissibility issues',
+ 'Advise clients on PGA registration and pre-import obligations'],
+ context:'<p>For huge swaths of imports — food, drugs, devices, cosmetics, chemicals, vehicles, wildlife, consumer products — CBP is the gatekeeper but the real admissibility decision belongs to another agency. PGA requirements are a leading cause of delays, holds, and detentions, and clients frequently don’t know their product is regulated until cargo is stuck. Knowing the PGA landscape turns a broker from an entry-filer into a supply-chain risk manager.</p>',
+ terms:[['PGA','Partner Government Agency — any of ~47 agencies with import requirements enforced at the border via CBP.'],
+ ['Single window','ACE’s consolidation of CBP and PGA filings into one electronic submission.'],
+ ['PGA Message Set','Structured PGA data transmitted electronically with the entry.'],
+ ['DIS','Document Image System — for uploading supporting documents (certificates, permits) to CBP/PGAs.'],
+ ['FDA Prior Notice','Advance notification required for imported food.'],
+ ['Prior Notice / entry review','PGA review that can result in “may proceed,” hold, exam, or refusal.'],
+ ['Admissibility','Whether the goods legally may enter — the PGA, not just CBP, decides for regulated products.']],
+ legal:'<p>Each PGA has its own statute and rules (e.g., FDA under the FD&amp;C Act; USDA/APHIS under plant/animal health law; EPA under TSCA/FIFRA/Clean Air Act; FWS under the Lacey Act/ESA; CPSC under the CPSA; DOT/NHTSA for vehicles). CBP enforces these at entry under its own authority plus the specific agency’s. ACE’s <b>single window</b> (mandated by SAFE Port Act / TFTEA direction) is the electronic mechanism: the broker transmits the <b>PGA Message Set</b> and uploads documents via <b>DIS</b>, and the relevant agency returns a disposition. Getting a code, form, or certificate wrong stalls the whole entry.</p>',
+ explain:'<p><b>PGA determination starts with classification.</b> The HTS code often triggers PGA flags in ACE, but the real question is the product’s nature and use. A single shipment can implicate multiple PGAs (e.g., a food product in a coated can might touch FDA and EPA). The advisor’s job: identify every applicable PGA <i>before</i> shipment, ensure the client holds any required registrations/permits, and prepare the data set so the entry clears on the first pass.</p><p><b>Common triggers:</b> FDA (food, drugs, devices, cosmetics, radiation-emitting products), USDA/APHIS (plants, animals, wood packing, some foods), EPA (chemicals, pesticides, engines/vehicles emissions), FWS (wildlife and products), CPSC (consumer products/children’s goods), DOT/NHTSA (motor vehicles/equipment), TTB (alcohol/tobacco), FCC (radio-frequency devices).</p>',
+ workflowIntro:'<p>PGA clearance workflow:</p>',
+ workflow:['Identify the product’s nature/use and screen for all applicable PGAs (not just HTS flags).',
+ 'Confirm client registrations/permits (e.g., FDA facility registration, EPA/TSCA certifications) are in place pre-import.',
+ 'Gather required certificates, test reports, and permits.',
+ 'Transmit the PGA Message Set with the entry; upload documents via DIS.',
+ 'Await agency disposition (may proceed / hold / exam / refuse).',
+ 'Respond to holds/exams; provide additional data or samples.',
+ 'Secure release; retain PGA records.',
+ 'Advise on recurring compliance (labeling, ongoing registration renewals).'],
+ examples:'<div class="case"><span class="lbl">Case study — FDA hold on a “simple” import</span><p>An importer of stainless tumblers is surprised by an FDA hold — the tumblers are “food-contact” articles subject to FDA. Without prior notice data and compliant materials documentation, cargo sits at the port accruing demurrage. Pre-screening the product’s food-contact status would have flagged FDA before shipment.</p></div><div class="case"><span class="lbl">Case study — Lacey Act declaration</span><p>Wooden furniture requires a Lacey Act declaration of plant species and origin. A missing declaration triggers an APHIS hold. Building species/origin data collection into supplier onboarding prevents the delay.</p></div>',
+ mistakes:['Relying only on HTS flags and missing a PGA the product actually implicates.',
+ 'Discovering registration requirements after cargo arrives.',
+ 'Incomplete or mismatched PGA data causing repeated rejections.',
+ 'Not budgeting time for PGA review in transit planning.',
+ 'Failing to retain PGA documentation for audits.'],
+ best:['Screen every product for all applicable PGAs at onboarding, not at entry.',
+ 'Verify client registrations/permits well before first shipment.',
+ 'Maintain per-product PGA data templates and certificate libraries.',
+ 'Build PGA review time into lead-time planning.',
+ 'Keep PGA records with the entry for the full retention period.'],
+ checklist:['All applicable PGAs identified for the product',
+ 'Client registrations/permits confirmed active',
+ 'Required certificates/test reports/permits collected',
+ 'PGA Message Set prepared and transmitted via ACE',
+ 'Supporting docs uploaded to DIS',
+ 'Agency disposition received and holds resolved',
+ 'PGA records archived with the entry'],
+ ai:['Product-to-PGA mapping from descriptions and specs (beyond HTS flags)',
+ 'Certificate/permit library management with expiry alerts',
+ 'PGA data validation before transmission to reduce rejections',
+ 'Hold-risk prediction from historical dispositions',
+ 'Automated supplier solicitation for PGA-required data (species, materials, test reports)'],
+ review:['What is the single-window model and how do brokers transmit PGA data?',
+ 'Why is classification necessary but not sufficient to identify PGAs?',
+ 'Name five PGAs and a product each regulates.',
+ 'What dispositions can a PGA return on an entry?',
+ 'How does pre-import screening prevent PGA holds?'],
+ sources:[['CBP — Partner Government Agencies','https://www.cbp.gov/trade/ace/features/pga'],
+ ['FDA — Importing food and products','https://www.fda.gov/industry/import-program-food-and-drug-administration-fda'],
+ ['USDA APHIS — Import requirements','https://www.aphis.usda.gov/aphis/ourfocus/importexport'],
+ ['EPA — Importing (TSCA, engines, pesticides)','https://www.epa.gov/importing-exporting'],
+ ['CBP — ACE PGA Message Set / DIS','https://www.cbp.gov/trade/ace']]
+}},
+
+{roman:'XII',short:'Consulting Methodology',title:'Consulting Methodology',
+ subtitle:'How the firm delivers advisory work consistently: engagement types, the diagnostic-to-implementation arc, deliverables, and quality control.',
+ c:{
+ objectives:['Define the firm’s standard engagement types and their scope',
+ 'Run a repeatable diagnostic that quantifies opportunity and risk',
+ 'Produce consistent, defensible deliverables',
+ 'Price advisory work on value and manage scope',
+ 'Build methodology into reusable IP that outlives any individual consultant'],
+ context:'<p>Consistency is what separates a firm from a collection of experts. If every consultant runs a different process, quality is unpredictable, work can’t be delegated, and the methodology never becomes an asset. A codified methodology lets the firm scale beyond the founder, train new hires fast, defend its work under audit, and eventually productize into software. This volume is the operating system for the advisory side of the business.</p>',
+ terms:[['Engagement type','A standardized service offering with defined scope, deliverables, and price (e.g., duty-savings assessment).'],
+ ['Diagnostic','The data-driven assessment phase that quantifies opportunity and risk before recommendations.'],
+ ['Deliverable','The standardized output (memo, roadmap, workpaper) with consistent structure and citation.'],
+ ['Workpaper','The documented basis for a determination — the audit-defense artifact.'],
+ ['Value-based pricing','Pricing tied to quantified client outcome (savings, risk avoided) rather than hours.'],
+ ['Scope control','Managing engagement boundaries to prevent unpriced expansion.'],
+ ['Playbook','Reusable step-by-step procedure encoding the firm’s method for a task.']],
+ legal:'<p>Methodology intersects law at the quality bar: advisory deliverables must reflect <b>reasonable care</b> standards (Volume III), cite <b>primary sources</b> (HTSUS, C.F.R., rulings), and be defensible if the client is audited. Where the firm gives opinions that touch legal conclusions, it must respect the line between customs consulting and the practice of law, and coordinate with counsel on privilege-sensitive matters (e.g., prior disclosures, penalty defense). Workpapers should be built as if CBP will read them.</p>',
+ explain:'<p><b>Every engagement follows the same arc:</b> Scope → Diagnose → Analyze → Recommend → Implement → Monitor. The <b>diagnostic</b> is the heart: pull the client’s data (entries, BOMs, supplier terms), quantify duty spend and compliance risk, and produce a fact base before opinions. Recommendations are then <b>ranked by ROI and risk</b> (see Volume VIII) and packaged into a roadmap with owners and timelines.</p><p><b>Standard engagement types</b> the firm should productize: (1) Duty-Savings Assessment; (2) Classification Database Build/Review; (3) Valuation Study (incl. first-sale); (4) FTA Qualification Program; (5) FTZ Feasibility; (6) Compliance Program Design / Mock Focused Assessment; (7) Prior-Disclosure Support (with counsel); (8) Export Compliance Program. Each has a fixed template, workpaper set, and deliverable format.</p><p><b>Deliverables</b> share a house structure: executive summary with quantified impact, methodology, findings with citations, recommendations ranked, implementation plan, and appendix of workpapers. Consistency here is the brand.</p>',
+ workflowIntro:'<p>Standard engagement lifecycle:</p>',
+ workflow:['Scope: define objectives, boundaries, data needs, deliverables, and price in a one-page SOW.',
+ 'Diagnose: collect and validate client data; build the quantified fact base.',
+ 'Analyze: apply the relevant technical playbook (classification, valuation, origin, etc.).',
+ 'Recommend: rank options by ROI and risk; draft the deliverable to house structure.',
+ 'QC: independent review against a checklist before client delivery.',
+ 'Deliver: present findings and secure decisions on the roadmap.',
+ 'Implement: execute changes with documentation and rulings as needed.',
+ 'Monitor: recurring review; feed results back into case studies and playbooks.'],
+ examples:'<div class="case"><span class="lbl">Case study — productized assessment</span><p>The firm standardizes a two-week “Duty-Savings Assessment”: fixed data-request list, an analysis template that runs every lever from Volume VIII, and a standard 15-page deliverable. A new senior analyst can run it in week two of employment because the method is codified. It converts ~60% of brokerage clients into paid advisory engagements — the growth engine of the firm.</p></div>',
+ mistakes:['Bespoke process for every engagement — no consistency, no leverage.',
+ 'Recommendations without a quantified diagnostic to back them.',
+ 'Deliverables that vary by consultant and lack primary-source citations.',
+ 'Scope creep eroding margin.',
+ 'Methodology living in people’s heads rather than documented playbooks.'],
+ best:['Standardize engagement types with fixed scope, templates, and pricing.',
+ 'Lead with a data-driven diagnostic; quantify before recommending.',
+ 'Enforce a house deliverable structure with citations and workpapers.',
+ 'Price on value; control scope with clear SOWs and change orders.',
+ 'Capture every engagement’s method improvements back into the playbooks.'],
+ checklist:['One-page SOW with objectives, scope, data needs, deliverables, price',
+ 'Standard data-request list issued and data validated',
+ 'Applicable technical playbook followed',
+ 'Recommendations ranked by ROI and risk',
+ 'Independent QC review completed against checklist',
+ 'House-structure deliverable with primary-source citations',
+ 'Implementation plan with owners and dates',
+ 'Monitoring cadence and case-study capture'],
+ ai:['Diagnostic automation (data ingestion, baselining, opportunity flags)',
+ 'Deliverable drafting from workpapers with enforced structure and citations',
+ 'Playbook copilots that guide analysts through each engagement type',
+ 'Knowledge base that surfaces prior work and rulings for reuse',
+ 'Scope and margin tracking across engagements'],
+ review:['Name the six phases of the standard engagement arc.',
+ 'Why does the diagnostic precede recommendations?',
+ 'List five standard engagement types the firm should productize.',
+ 'What belongs in the house deliverable structure?',
+ 'How does codified methodology enable scaling beyond the founder?'],
+ sources:[['CBP — Informed Compliance Publications (technical basis for deliverables)','https://www.cbp.gov/trade/rulings/informed-compliance-publications'],
+ ['CBP — Focused Assessment program overview','https://www.cbp.gov/trade/regulatory-audit'],
+ ['19 C.F.R. Part 177 — Rulings (basis for opinions)','https://www.ecfr.gov/current/title-19/chapter-I/part-177']]
+}},
+
+{roman:'XIII',short:'Operations & Firm Management',title:'Operations & Firm Management',
+ subtitle:'Running the firm: licensing and permits, org design, hiring and training, QA, risk and E&O, finance, and continuing education.',
+ c:{
+ objectives:['Structure the firm’s licenses, permits, and responsible supervision',
+ 'Design the org and career path from entry clerk to licensed advisor',
+ 'Build QA, risk management, and E&O coverage',
+ 'Manage firm finances: pricing, utilization, and margin by service line',
+ 'Meet the broker continuing-education and reporting obligations'],
+ context:'<p>A great methodology fails without a firm that can execute it reliably, hire and retain licensed talent, and manage its own regulatory and financial risk. This volume covers the management infrastructure: how the firm is licensed and supervised, how people grow, how quality is enforced, and how the economics stay healthy. It is the difference between a founder’s practice and an enduring institution.</p>',
+ terms:[['National permit','CBP permit allowing a broker to conduct customs business across all districts (replaced district-by-district permits under modernization).'],
+ ['Qualifying broker','The individually licensed broker who provides responsible supervision and control for the firm’s license.'],
+ ['Responsible supervision and control (RSC)','The 19 C.F.R. § 111 duty to adequately supervise customs business, judged on multiple factors.'],
+ ['Continuing education (CE)','New requirement: 36 CE credits per triennial period for individually licensed brokers (20 for the 2024–2027 transitional period).'],
+ ['Triennial Status Report (TSR)','Periodic report each licensed broker files with CBP; CE reporting begins with the Feb 2027 TSR.'],
+ ['E&O insurance','Errors-and-omissions coverage protecting the firm against professional-liability claims.'],
+ ['Utilization','Share of staff time billed to clients — the core services-firm productivity metric.']],
+ legal:'<p>The firm operates under a broker license and permit (19 U.S.C. § 1641; 19 C.F.R. Part 111). The <b>2022 broker modernization rule</b> eliminated district permits in favor of a single <b>national permit</b>, removed the district-broker requirement, and reinforced <b>KYC</b> and RSC obligations. The <b>continuing-education final rule</b> (effective for the 2024–2027 triennial) requires licensed brokers to earn <b>36 CE credits per triennial</b> (a reduced <b>20 credits</b> for the transitional 2024–2027 period, earned Jan 1, 2025–Jan 31, 2027, reported in the Feb 2027 TSR). RSC is assessed on factors including the ratio of licensed to unlicensed staff, training, written procedures, and error rates — so management practices are literally a compliance matter.</p>',
+ explain:'<p><b>Org design</b> typically layers entry writers/clerks → senior entry/compliance specialists → licensed brokers → advisory consultants → principals. The scarce resource is licensed brokers, so the firm should sponsor exam prep and CE, and build a pipeline. RSC means the licensed brokers must genuinely oversee the unlicensed staff’s customs business — documented procedures, review sampling, and training are the evidence.</p><p><b>Quality and risk:</b> a QA program (pre-transmission review sampling, error-rate tracking, root-cause remediation) protects both clients and the firm’s RSC standing. Carry adequate <b>E&O</b> and maintain bonds. <b>Finance:</b> manage each service line’s margin separately — brokerage on utilization and automation, advisory on realization and value pricing, software on gross margin and retention. Track utilization, realization, and error rates as the core dashboard.</p>',
+ workflowIntro:'<p>Firm operating cadence:</p>',
+ workflow:['Maintain license, national permit, bonds, and E&O; track renewals.',
+ 'Staff to RSC ratios; document supervision, training, and written procedures.',
+ 'Run QA: sample entries pre-transmission, track error rates, remediate root causes.',
+ 'Manage the CE program so every licensed broker meets credit and TSR deadlines.',
+ 'Review service-line P&L monthly (utilization, realization, margin).',
+ 'Run hiring and exam-prep pipeline for licensed talent.',
+ 'Conduct periodic internal compliance review of the firm itself.',
+ 'Refresh SOPs and playbooks on regulatory change.'],
+ examples:'<div class="case"><span class="lbl">Case study — RSC under scrutiny</span><p>A fast-growing firm added unlicensed entry writers faster than it could supervise them; error rates crept up and a CBP inquiry probed responsible supervision. The firm instituted documented review sampling, a written procedures manual, and a licensed-to-unlicensed staffing ratio target — turning a compliance risk into a quality advantage.</p></div>',
+ mistakes:['Scaling unlicensed headcount without demonstrable RSC.',
+ 'Treating CE and TSR deadlines as afterthoughts.',
+ 'No QA sampling — discovering error trends only via CBP.',
+ 'Blended P&L that hides which service lines actually make money.',
+ 'Under-insured on E&O relative to advisory exposure.'],
+ best:['Document supervision, procedures, and training as living RSC evidence.',
+ 'Run a QA program with error-rate tracking and root-cause fixes.',
+ 'Sponsor exam prep and manage CE proactively to keep the license pipeline full.',
+ 'Manage each service line’s economics separately.',
+ 'Right-size E&O and bonds to the firm’s risk profile.'],
+ checklist:['License, national permit, bonds, and E&O current',
+ 'RSC staffing ratios and written procedures documented',
+ 'QA sampling and error-rate tracking in place',
+ 'CE credits tracked per broker; TSR deadlines calendared',
+ 'Service-line P&L reviewed monthly',
+ 'Licensed-talent hiring/exam-prep pipeline active',
+ 'Internal firm compliance review scheduled'],
+ ai:['QA sampling and error-pattern analytics across entries',
+ 'CE and TSR deadline tracking and evidence management',
+ 'Utilization/realization dashboards by service line',
+ 'Onboarding copilots and training-content generation for new staff',
+ 'Regulatory-change monitoring that updates SOPs and playbooks'],
+ review:['What did the 2022 broker modernization rule change (permits, KYC, RSC)?',
+ 'State the CE requirement and the 2024–2027 transitional numbers and reporting deadline.',
+ 'How is responsible supervision and control assessed?',
+ 'What are the core productivity metrics for a services firm?',
+ 'Why manage each service line’s economics separately?'],
+ sources:[['19 C.F.R. Part 111 — Customs Brokers','https://www.ecfr.gov/current/title-19/chapter-I/part-111'],
+ ['CBP — Continuing Education for Licensed Customs Brokers','https://www.cbp.gov/trade/programs-administration/customs-brokers/continuing-education'],
+ ['Federal Register — CE Requirement Final Rule (2024)','https://www.federalregister.gov/documents/2024/11/01/2024-24464/continuing-education-requirement-for-licensed-customs-brokers'],
+ ['CBP — Broker Modernization (national permit)','https://www.cbp.gov/trade/programs-administration/customs-brokers']]
+}},
+
+{roman:'XIV',short:'Technology, AI & Software',title:'Technology, AI & Software',
+ subtitle:'The systems that run a modern trade firm and the AI that turns methodology into product — architecture, data, build-vs-buy, and governance.',
+ c:{
+ objectives:['Map the technology stack of a modern customs and advisory firm',
+ 'Design the trade data model that powers automation and analytics',
+ 'Decide build vs. buy across the stack',
+ 'Apply AI to classification, screening, optimization, and monitoring responsibly',
+ 'Govern AI outputs against reasonable-care and accuracy requirements'],
+ context:'<p>Technology is both an operating necessity and the firm’s path to outsized value. Brokerage margins are compressing toward automation; advisory scales only when methodology is productized. The firms that win will treat their trade data as an asset and their playbooks as software specs. AI is uniquely suited to trade work — it is text-heavy, rules-based, and reference-dense — but the accuracy and audit stakes demand human-in-the-loop governance.</p>',
+ terms:[['ACE / ABI','CBP’s system and the EDI interface; the system of record the firm integrates with.'],
+ ['Customs/entry software','Platforms that prepare and transmit entries (e.g., market ABI software); the operational core.'],
+ ['Trade data model','The structured schema of products, classifications, values, origins, suppliers, entries, and duties.'],
+ ['Human-in-the-loop','Workflow where AI proposes and a qualified human reviews/approves — essential for reasonable care.'],
+ ['RAG','Retrieval-augmented generation — grounding LLM outputs in primary sources (HTSUS, C.F.R., rulings).'],
+ ['Straight-through processing','Fully automated entry preparation with exception-only human review.'],
+ ['Golden record','The authoritative, versioned classification/value/origin decision per product.']],
+ legal:'<p>Technology does not change legal responsibility: the importer’s reasonable-care duty and the broker’s RSC apply to AI-assisted work just as to manual work. That means AI outputs affecting classification, valuation, origin, screening, or licensing must be <b>reviewable, cited, and approved by a qualified human</b>, and the decision trail must be retained for the five-year record. Data handling must respect KYC and, for export data, the sensitivity of controlled technical data. Vendor tools that transmit to ACE must be certified/compatible; AI that touches export-controlled technical data can itself raise EAR/deemed-export considerations.</p>',
+ explain:'<p><b>The stack, bottom to top.</b> (1) <b>System of record</b> — entry/ABI software integrated with ACE. (2) <b>Data layer</b> — a unified trade data model (products, HTS, values, origins, suppliers, entries, PGA, duties) that most firms lack and that unlocks everything above it. (3) <b>Automation</b> — document extraction, three-way reconciliation, deadline orchestration, bond monitoring. (4) <b>Intelligence</b> — AI for classification, screening, optimization, and monitoring. (5) <b>Client layer</b> — dashboards, landed-cost tools, alerts.</p><p><b>Build vs. buy:</b> buy the commodity system of record (don’t rebuild ABI/ACE plumbing); build the data model and the differentiated AI/analytics that encode your methodology — that is the proprietary IP. <b>AI patterns that work now:</b> RAG-grounded classification with GRI-structured reasoning and CROSS citations; continuous restricted-party screening with match adjudication; entry-data optimization scanning; and tariff-change monitoring tied to client HTS portfolios. <b>Governance is non-negotiable:</b> confidence thresholds, human review queues, citation requirements, versioned golden records, and audit logging.</p>',
+ workflowIntro:'<p>Technology build roadmap:</p>',
+ workflow:['Adopt a proven entry/ABI system of record integrated with ACE.',
+ 'Design and populate a unified trade data model as the single source of truth.',
+ 'Automate document intake, reconciliation, and deadline/bond monitoring.',
+ 'Layer RAG-grounded AI for classification and origin with human review.',
+ 'Add continuous screening and duty-optimization scanning.',
+ 'Build client-facing dashboards, landed-cost tools, and alerts.',
+ 'Implement AI governance: confidence thresholds, review queues, citations, audit logs.',
+ 'Productize the highest-value internal tools into client software.'],
+ examples:'<div class="case"><span class="lbl">Case study — productizing the method</span><p>The firm’s internal RAG classification assistant — grounded in the HTSUS, ENs, and CROSS, producing GRI-structured reasoning that a licensed broker approves — cut classification time ~70% while improving consistency. Packaged with the golden-record data model, it became a client-facing product and a third revenue leg, with human-in-the-loop review preserving reasonable care.</p></div>',
+ mistakes:['Rebuilding commodity ABI/ACE plumbing instead of buying it.',
+ 'Deploying AI without human review on legally consequential decisions.',
+ 'No unified data model — automation stalls on fragmented data.',
+ 'Ungrounded LLM outputs (hallucinated codes/rulings) with no citations.',
+ 'No audit logging or versioning of AI-assisted decisions.'],
+ best:['Buy the system of record; build the data model and differentiated AI.',
+ 'Ground every AI determination in primary sources with citations (RAG).',
+ 'Keep humans in the loop on classification, valuation, origin, screening, licensing.',
+ 'Maintain versioned golden records and full audit logs.',
+ 'Sequence: data model first, then automation, then intelligence, then product.'],
+ checklist:['Entry/ABI system of record integrated with ACE',
+ 'Unified trade data model designed and populated',
+ 'Document intake, reconciliation, deadline/bond automation live',
+ 'RAG-grounded AI with citations for classification/origin',
+ 'Continuous screening and optimization scanning',
+ 'AI governance: thresholds, review queues, audit logs, versioning',
+ 'Client dashboards and alerts',
+ 'Productization roadmap for internal tools'],
+ ai:['RAG classification/origin copilots grounded in HTSUS, ENs, CROSS',
+ 'Continuous sanctions/restricted-party screening with adjudication',
+ 'Duty-optimization opportunity scanning across entry data',
+ 'Tariff-action monitoring mapped to each client’s HTS portfolio',
+ 'Document extraction and straight-through entry processing with exception review',
+ 'Client-facing landed-cost and exposure dashboards'],
+ review:['Describe the five layers of the modern trade-firm stack.',
+ 'What should the firm build vs. buy, and why is the data model proprietary?',
+ 'Why must AI-assisted classification stay human-in-the-loop?',
+ 'What does RAG grounding add over a raw LLM for classification?',
+ 'What governance controls keep AI outputs audit-defensible?'],
+ sources:[['CBP — ACE and the Trade Facilitation single window','https://www.cbp.gov/trade/automated'],
+ ['CBP — Recordkeeping (Part 163)','https://www.ecfr.gov/current/title-19/chapter-I/part-163'],
+ ['CBP — CROSS (grounding source for AI classification)','https://rulings.cbp.gov/'],
+ ['USITC — HTSUS (grounding source)','https://hts.usitc.gov/']]
+}},
+
+{roman:'XV',short:'Case Studies, Exercises & Templates',title:'Case Studies, Exercises & Templates',
+ subtitle:'Applied practice: worked cases across all disciplines, training exercises, and the reusable templates that operationalize the Bible.',
+ c:{
+ objectives:['Integrate multiple disciplines to solve realistic client problems',
+ 'Practice classification, valuation, origin, and optimization end-to-end',
+ 'Use the firm’s standard templates and checklists',
+ 'Onboard new hires through structured exercises',
+ 'Convert engagements into reusable case studies'],
+ context:'<p>The prior volumes teach the disciplines in isolation; real engagements require combining them under time pressure with incomplete data. This volume is the practice range and the template vault — the place where knowledge becomes capability. It doubles as the onboarding curriculum: a new hire who works these cases and internalizes the templates can contribute quickly and consistently.</p>',
+ terms:[['Integrated case','A scenario requiring two or more disciplines (e.g., classification + origin + optimization).'],
+ ['Exercise set','Graded practice problems mapped to each volume’s learning objectives.'],
+ ['Template','A reusable document (SOW, workpaper, deliverable, checklist) encoding the house standard.'],
+ ['Onboarding path','The sequenced set of readings, exercises, and shadowing for new staff.'],
+ ['Case study','An anonymized record of a real engagement, its method, and quantified outcome — sales and training asset.']],
+ legal:'<p>All worked cases and templates must reflect the legal standards from Volumes III–XI — reasonable care, primary-source citation, and audit-ready workpapers. Case studies used externally must be anonymized to protect client confidentiality and any privileged material (especially prior-disclosure and penalty matters, which should be coordinated with counsel before any external use).</p>',
+ explain:'<p><b>How to use this volume.</b> Each integrated case states a scenario, the data provided, and the deliverable expected; work it using the relevant playbooks, then compare against the model approach. The <b>template library</b> is the operational payoff of the whole Bible: standardized SOW, data-request list, classification workpaper, valuation memo, origin/RVC worksheet, duty-savings roadmap, FTZ feasibility model, compliance-manual outline, prior-disclosure package, and export-determination record. Every engagement should start from a template, not a blank page.</p><p><b>Onboarding:</b> new hires read Volumes II–III, then work the classification and valuation exercise sets, then shadow live entries, then run a supervised diagnostic — a structured path from zero to billable.</p>',
+ workflowIntro:'<p>Turning an engagement into reusable IP:</p>',
+ workflow:['Run the engagement using the standard playbook and templates.',
+ 'Capture the fact pattern, method, decisions, and quantified outcome.',
+ 'Anonymize and clear for internal (and, if applicable, external) use.',
+ 'File as a case study in the knowledge base, tagged by discipline and industry.',
+ 'Feed method improvements back into the relevant volume’s playbook.',
+ 'Add a matching exercise to the training set.'],
+ examples:'<div class="case"><span class="lbl">Integrated case A — the tariff-shock importer</span><p>A $25M electronics importer faces a duty spike after new Section 301/232 actions. <b>Task:</b> quantify exposure (Vol VIII diagnostic), verify classifications (Vol V), test origin-engineering options and UFLPA exposure (Vol VII), evaluate first-sale (Vol VI) and an FTZ (Vol IX), and assess refund eligibility on invalidated IEEPA tariffs (Vol III/VIII). <b>Deliverable:</b> ROI-ranked mitigation roadmap. This single case exercises six volumes.</p></div><div class="case"><span class="lbl">Integrated case B — the surprised food importer</span><p>A specialty-food startup’s first container is held. <b>Task:</b> identify PGAs (Vol XI: FDA prior notice, possible USDA), fix registration gaps, correct classification (Vol V), and design a compliance program (Vol III/XII) so it doesn’t recur. <b>Deliverable:</b> release plan + go-forward SOP.</p></div><div class="case"><span class="lbl">Exercise set — classification drills</span><p>Ten graded problems: a multifunction machine (GRI 3), a retail gift set (GRI 3(b)), an unassembled kit (GRI 2(a)), parts vs. accessories (Section notes), and textile sets — each requiring written GRI reasoning and a CROSS check.</p></div>',
+ mistakes:['Starting engagements from a blank page instead of a template.',
+ 'Solving integrated problems one discipline at a time and missing interactions.',
+ 'Failing to capture completed engagements as reusable case studies.',
+ 'Using client cases externally without proper anonymization/clearance.',
+ 'Onboarding by osmosis rather than a structured exercise path.'],
+ best:['Begin every engagement from the matching template.',
+ 'Work integrated cases holistically, mapping cross-volume interactions.',
+ 'Systematically convert engagements into anonymized case studies.',
+ 'Maintain a tagged, searchable case and template library.',
+ 'Run new hires through the structured onboarding path.'],
+ checklist:['Standard SOW template',
+ 'Data-request list template',
+ 'Classification workpaper template (GRI-structured, CROSS-cited)',
+ 'Valuation memo template (additions, related-party, first-sale)',
+ 'Origin / RVC worksheet template',
+ 'Duty-savings roadmap template (ROI-ranked)',
+ 'FTZ feasibility model template',
+ 'Compliance manual outline + mock-Focused-Assessment checklist',
+ 'Prior-disclosure package template (with counsel)',
+ 'Export-determination record template',
+ 'Case-study capture template'],
+ ai:['Auto-generation of first-draft deliverables from templates + workpapers',
+ 'A case-study/knowledge base with semantic search across prior engagements',
+ 'Adaptive training that assigns exercises based on a new hire’s gaps',
+ 'Template auto-population from client data',
+ 'Playbook copilots that walk analysts through integrated cases'],
+ review:['Work integrated case A and produce an ROI-ranked roadmap citing each volume used.',
+ 'For the classification drill set, write the GRI reasoning for the gift set and the multifunction machine.',
+ 'Which templates would you use for a first-sale valuation engagement?',
+ 'Design a 30-day onboarding path from these volumes and exercises.',
+ 'How do you convert a completed engagement into a reusable, shareable case study?'],
+ sources:[['CBP — CROSS (for classification drills)','https://rulings.cbp.gov/'],
+ ['USITC — HTSUS (for exercises)','https://hts.usitc.gov/'],
+ ['CBP — Informed Compliance Publications (model methodology)','https://www.cbp.gov/trade/rulings/informed-compliance-publications'],
+ ['CBP — Focused Assessment (mock-audit basis)','https://www.cbp.gov/trade/regulatory-audit']]
+}}
+];
+</script>
+<script>
+/* ---------- app ---------- */
+const nav=document.getElementById('nav'),content=document.getElementById('content'),crumb=document.getElementById('crumb'),q=document.getElementById('q');
+function buildNav(filter=''){
+  nav.innerHTML='';
+  const home=document.createElement('button');home.className='navhome';home.innerHTML='<span class="vn">⌂</span> Home &amp; Contents';
+  home.onclick=()=>{showHome();setActive(null);};
+  if(!filter) nav.appendChild(home);
+  const grp=document.createElement('div');grp.className='grp';grp.textContent='Volumes';nav.appendChild(grp);
+  let any=false;
+  V.forEach((v,i)=>{
+    const hay=(v.title+' '+v.subtitle+' '+v.short).toLowerCase();
+    if(filter && !hay.includes(filter)) return;
+    any=true;
+    const b=document.createElement('button');b.dataset.i=i;
+    b.innerHTML='<span class="vn">'+v.roman+'</span> '+v.short;
+    b.onclick=()=>{showVolume(i);setActive(i);};
+    nav.appendChild(b);
+  });
+  if(filter && !any){const n=document.createElement('div');n.className='nohit';n.style.display='block';n.textContent='No volumes match “'+filter+'”';nav.appendChild(n);}
+}
+function setActive(i){[...nav.querySelectorAll('button')].forEach(b=>b.classList.toggle('active', b.dataset.i!==undefined && +b.dataset.i===i));}
+function showVolume(i){const v=V[i];content.innerHTML=renderVolume(v);crumb.innerHTML='<b>Volume '+v.roman+'</b> &nbsp;·&nbsp; '+v.title;window.scrollTo(0,0);document.querySelector('.main').scrollTop=0;}
+function showHome(){
+  crumb.innerHTML='<b>Home</b>';
+  let cards=V.map((v,i)=>'<button onclick="showVolume('+i+');setActive('+i+')"><b>Volume '+v.roman+' — '+v.short+'</b><span>'+v.subtitle+'</span></button>').join('');
+  content.innerHTML=
+   '<div class="hero"><h2>The Global Trade Advisory Bible</h2>'
+   +'<p>A comprehensive reference library for building and operating a world-class customs brokerage and global trade advisory firm — knowledge base, training curriculum, consulting methodology, software-requirements repository, and long-term IP.</p>'
+   +'<div class="kpi"><div><b>15</b><span>Volumes</span></div><div><b>12</b><span>Sections per chapter</span></div><div><b>July 2026</b><span>Current-as-of edition</span></div></div></div>'
+   +'<div class="banner"><b>Read me first — volatile landscape.</b> Tariff law is in unusual flux: the Supreme Court struck down the IEEPA “reciprocal” tariffs (Feb 2026); the Section 122 10% surcharge is set to expire July 24, 2026 and is under appeal; de minimis (§321) is suspended for all countries; and the administration is rebuilding tariffs via new Section 301/232 actions. Treat all specific rates and tariff-action statuses as time-sensitive and verify against primary sources before advising.</div>'
+   +'<div class="sec"><h3><span class="ic">📚</span>How this reference is built</h3>'
+   +'<p>Every volume follows the same chapter format so it reads consistently and trains predictably: <span class="chip">Learning objectives</span><span class="chip">Business context</span><span class="chip">Key terminology</span><span class="chip">Legal &amp; regulatory framework</span><span class="chip">Plain-English explanation</span><span class="chip">Process maps &amp; workflows</span><span class="chip">Examples &amp; case studies</span><span class="chip">Mistakes &amp; best practices</span><span class="chip">Checklists &amp; SOPs</span><span class="chip">Technology &amp; AI opportunities</span><span class="chip">Review questions</span><span class="chip">Primary sources</span></p>'
+   +'<p>Use the left navigation or the cards below to open a volume. Filter volumes with the search box.</p></div>'
+   +'<div class="sec"><h3><span class="ic">📖</span>Volumes</h3><div class="tocgrid">'+cards+'</div></div>'
+   +'<div class="footy">The Global Trade Advisory Bible · living reference edition. Educational knowledge base, not legal advice. Coordinate penalty, prior-disclosure, and privilege-sensitive matters with counsel.</div>';
+  window.scrollTo(0,0);
+}
+q.addEventListener('input',e=>buildNav(e.target.value.trim().toLowerCase()));
+buildNav();showHome();
+</script>
+</body>
+</html>
